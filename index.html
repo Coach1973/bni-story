@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>商務啟航：品牌信任的試金石｜大樹教練 說故事完成入會訪談</title>
-<meta name="description" content="不背生硬教條，用 5 個故事測出你的商務影響力。8～10 分鐘，玩完五關，自動完成《BNI 入會審查訪談表》25 題。">
-<meta property="og:title" content="商務啟航：品牌信任的試金石">
-<meta property="og:description" content="用 5 個商業抉擇故事，完成你的入會訪談。">
+<title>說完故事，就完成入會訪談｜大樹教練</title>
+<meta name="description" content="入會訪談不是審查，而是深度了解即將加入團隊的會員夥伴狀態。讀完一張張故事卡，就完成 BNI 入會訪談表。">
+<meta property="og:title" content="說完故事，就完成入會訪談">
+<meta property="og:description" content="入會訪談不是審查，而是深度了解即將加入團隊的會員夥伴狀態。">
 <meta property="og:image" content="images/IMG-001.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,141 +32,127 @@ input,button,select,textarea{font-size:20px}
 a{color:var(--gold-2)}
 :focus-visible{outline:3px solid var(--gold-2);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.serif{font-family:var(--serif)}
 .nw{white-space:nowrap;display:inline-block}
 .eyebrow{font-size:20px;letter-spacing:.18em;color:var(--gold-2);font-weight:700}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:50;height:var(--bar);background:rgba(14,16,20,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .topbar .wrap{height:100%;display:flex;align-items:center;gap:20px}
 .brand{font-family:var(--serif);font-weight:900;font-size:22px;color:var(--ink);text-decoration:none;white-space:nowrap}
 .brand b{color:var(--gold-2)}
-.track{flex:1;display:flex;align-items:center;justify-content:center;gap:0;min-width:0}
-.track .end{font-family:var(--serif);font-weight:900;font-size:22px;color:var(--muted);width:34px;text-align:center}
-.track .end.lit{color:var(--gold-2)}
-.track .seg{flex:1;max-width:70px;height:2px;background:var(--line)}
-.track .seg.lit{background:var(--gold)}
-.dot{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:700;color:var(--muted);border:2px solid var(--line);text-decoration:none;background:var(--bg-2);flex:none;transition:all .2s var(--ease)}
-.dot.now{border-color:var(--gold);color:var(--gold-2)}
-.dot.done{background:var(--gold);border-color:var(--gold);color:var(--gold-ink)}
-.menu-btn{width:48px;height:48px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:22px;cursor:pointer;flex:none}
-.bar-cta{font-size:20px;font-weight:700;text-decoration:none;color:var(--gold-ink);background:var(--gold);padding:10px 18px;border-radius:999px;white-space:nowrap}
-.drop{position:absolute;right:28px;top:calc(var(--bar) - 4px);width:min(420px,calc(100vw - 32px));background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;box-shadow:0 20px 60px rgba(0,0,0,.5);display:none}
+.prog{flex:1;display:flex;align-items:center;gap:14px;min-width:0}
+.prog .bar{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2));transition:width .4s var(--ease)}
+.prog .pct{font-size:20px;font-weight:700;color:var(--gold-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-btn{height:48px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 20px var(--sans);cursor:pointer;flex:none;padding:0 16px;white-space:nowrap}
+.drop{position:absolute;right:28px;top:calc(var(--bar) - 4px);width:min(440px,calc(100vw - 32px));max-height:calc(100vh - var(--bar) - 20px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;box-shadow:0 20px 60px rgba(0,0,0,.5);display:none}
 .drop.open{display:block}
-.drop a{display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:20px}
+.drop a{display:flex;gap:14px;align-items:center;padding:10px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:20px;line-height:1.4}
 .drop a:hover{background:var(--panel-2)}
-.drop a span{color:var(--muted);font-family:var(--serif);font-weight:900;width:34px}
-.drop a.done span{color:var(--gold-2)}
+.drop a span{color:var(--muted);font-family:var(--serif);font-weight:900;width:34px;flex:none}
+.drop a.done span{color:var(--ok)}
 .drop .drop-cta{justify-content:center;background:var(--gold);color:var(--gold-ink);font-weight:700;margin-top:8px}
-.drop .drop-cta:hover{background:var(--gold-2)}
 
 /* ---------- hero ---------- */
-.hero{padding:72px 0 40px;position:relative}
+.hero{padding:72px 0 40px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(48px,6.4vw,88px);line-height:1.12;letter-spacing:-.01em;margin:18px 0 22px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(46px,6vw,84px);line-height:1.15;margin:18px 0 22px}
 .hero h1 em{font-style:normal;color:var(--gold-2);display:block}
 .hero .lede{font-size:26px;color:var(--ink-2);margin:0 0 28px;max-width:30em}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px;padding:0;list-style:none}
 .chips li{font-size:20px;border:1px solid var(--line);border-radius:999px;padding:6px 16px;color:var(--ink-2);background:var(--bg-2)}
 .chips li b{color:var(--gold-2)}
 .btns{display:flex;flex-wrap:wrap;gap:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 22px/1 var(--sans);padding:20px 30px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s var(--ease),background .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 22px/1.2 var(--sans);padding:20px 30px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;transition:transform .15s var(--ease),background .15s}
 .btn:active{transform:scale(.98)}
 .btn-gold{background:var(--gold);color:var(--gold-ink)}
 .btn-gold:hover{background:var(--gold-2)}
 .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn-ghost:hover{border-color:var(--gold)}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
-.hero-fig{position:relative;margin:0}
+.hero-fig{margin:0}
 .hero-fig img{border-radius:20px;border:1px solid var(--line);aspect-ratio:16/10;object-fit:cover;width:100%}
 .hero-fig figcaption{font-size:20px;color:var(--muted);margin-top:10px}
+.slogan{margin-top:64px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;border-top:1px solid var(--line);padding-top:40px}
+.slogan .mark{font-family:var(--serif);font-weight:900;font-size:120px;line-height:.8;color:var(--gold)}
+.slogan blockquote{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.5}
+.slogan p{color:var(--ink-2);margin:16px 0 0;max-width:46em}
+.purpose{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.purpose div{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.purpose b{display:block;color:var(--gold-2);font-size:20px;letter-spacing:.06em}
+.purpose p{margin:6px 0 0;font-size:21px;color:var(--ink)}
 
-.preframe{margin-top:64px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;border-top:1px solid var(--line);padding-top:40px}
-.preframe .mark{font-family:var(--serif);font-weight:900;font-size:120px;line-height:.8;color:var(--gold)}
-.preframe blockquote{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(28px,3vw,38px);line-height:1.5}
-.preframe p{color:var(--ink-2);margin:16px 0 0;max-width:46em}
-.preframe cite{display:block;font-style:normal;font-size:20px;color:var(--gold-2);margin-top:14px;font-family:var(--sans);font-weight:700}
+/* ---------- deck overview ---------- */
+.deck{padding:70px 0 30px}
+.deck h2,.report h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,4vw,54px);line-height:1.25;margin:10px 0 14px}
+.deck .intro{color:var(--ink-2);max-width:42em;margin:0 0 30px}
+.deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.deck-grid a{display:block;height:100%;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;transition:border-color .15s,transform .15s var(--ease)}
+.deck-grid a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.deck-grid .n{font-family:var(--serif);font-weight:900;color:var(--gold-2);font-size:22px}
+.deck-grid .t{display:block;font-weight:700;font-size:21px;line-height:1.4;margin-top:2px}
+.deck-grid .m{display:block;font-size:20px;color:var(--muted);line-height:1.4;margin-top:4px}
+.deck-grid a.done{border-color:rgba(111,207,151,.6)}
+.deck-grid a.done .n::after{content:" ✓";color:var(--ok)}
 
-/* ---------- ladder ---------- */
-.ladder{padding:80px 0 40px}
-.ladder h2,.report h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,4vw,54px);line-height:1.25;margin:10px 0 14px}
-.ladder .intro{color:var(--ink-2);max-width:40em;margin:0 0 40px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;align-items:end}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;position:relative}
-.step:nth-child(1){margin-top:180px}.step:nth-child(2){margin-top:120px}.step:nth-child(3){margin-top:60px}
-.step .lv{font-size:20px;color:var(--muted);font-weight:700}
-.step h3{font-family:var(--serif);font-weight:900;font-size:28px;margin:6px 0 2px;line-height:1.3}
-.step .en{font-size:20px;color:var(--gold-2);margin:0 0 10px}
-.step p{font-size:20px;color:var(--ink-2);margin:0 0 12px;line-height:1.65}
-.step .tags{display:flex;flex-wrap:wrap;gap:8px}
-.step .tags a{font-size:20px;text-decoration:none;color:var(--gold-2);border:1px solid rgba(224,168,58,.45);border-radius:8px;padding:2px 10px}
-.step:nth-child(4){border-color:var(--gold);background:linear-gradient(180deg,rgba(224,168,58,.10),var(--panel))}
-
-/* ---------- stage ---------- */
-.stage{padding:96px 0 40px;position:relative;border-top:1px solid var(--line-soft)}
-.stage-head{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end;margin-bottom:34px}
-.numeral{font-family:var(--serif);font-weight:900;font-size:clamp(110px,14vw,200px);line-height:.78;color:transparent;-webkit-text-stroke:2px var(--gold);user-select:none}
-.stage.is-done .numeral{color:var(--gold);-webkit-text-stroke:0}
-.stage-head .kicker{font-size:20px;color:var(--gold-2);font-weight:700;letter-spacing:.12em}
-.stage-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,4.4vw,58px);line-height:1.2;margin:6px 0 0}
-.stage-head .q{font-size:20px;color:var(--muted);margin-top:8px}
-.stage-body{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-.stage:nth-of-type(even) .stage-body{grid-template-columns:1fr 1fr}
-.stage-fig{margin:0;position:sticky;top:calc(var(--bar) + 24px)}
-.stage-fig img{border-radius:18px;border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%}
-.stage-fig figcaption{font-size:20px;color:var(--muted);margin-top:10px}
-.story{font-size:23px;line-height:1.85;margin:0 0 28px}
-.story q{color:var(--gold-2);quotes:"『" "』"}
-.ask{font-family:var(--serif);font-weight:900;font-size:30px;margin:0 0 16px}
-
-/* choice cards — like two cards dealt face up */
+/* ---------- card section ---------- */
+.cardsec{padding:90px 0 40px;border-top:1px solid var(--line-soft)}
+.card-head{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:end;margin-bottom:30px}
+.numeral{font-family:var(--serif);font-weight:900;font-size:clamp(100px,13vw,180px);line-height:.78;color:transparent;-webkit-text-stroke:2px var(--gold);user-select:none}
+.cardsec.is-done .numeral{color:var(--gold);-webkit-text-stroke:0}
+.card-head .kicker{font-size:20px;color:var(--gold-2);font-weight:700;letter-spacing:.12em}
+.card-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(36px,4.4vw,58px);line-height:1.2;margin:6px 0 0}
+.card-body{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.card-body.solo{grid-template-columns:minmax(0,820px)}
+.card-fig{margin:0;position:sticky;top:calc(var(--bar) + 24px)}
+.card-fig img{border-radius:18px;border:1px solid var(--line);aspect-ratio:4/3;object-fit:cover;width:100%}
+.story p{font-size:23px;line-height:1.85;margin:0 0 20px}
+.voice{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:0 0 24px;padding:16px 18px;border:1px solid rgba(224,168,58,.5);border-radius:14px;background:rgba(224,168,58,.06)}
+.voice[hidden]{display:none}
+.voice b{color:var(--gold-2);font-size:20px}
+.voice audio{width:100%;max-width:420px}
+.quotes{margin:6px 0 26px;padding:0;list-style:none}
+.quotes li{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.6;padding:6px 0 6px 22px;border-left:3px solid var(--gold);margin-bottom:10px;color:var(--gold-2)}
+.ask{font-family:var(--serif);font-weight:900;font-size:30px;line-height:1.4;margin:10px 0 16px}
 .choices{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{text-align:left;font:inherit;font-size:21px;line-height:1.65;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:22px 22px 24px;cursor:pointer;position:relative;transition:transform .18s var(--ease),border-color .18s,box-shadow .18s,opacity .2s;min-height:220px}
-.card:hover:not([disabled]){transform:translateY(-4px) rotate(-.4deg);border-color:var(--gold)}
-.card .pip{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;font-family:var(--serif);font-weight:900;font-size:24px;background:var(--bg);border:1px solid var(--line);color:var(--gold-2);margin-bottom:12px}
-.card .pick{display:block;font-size:20px;color:var(--muted);margin-top:12px}
-.card.wrong{border-color:var(--bad);opacity:.6;cursor:not-allowed}
-.card.wrong .pick{color:var(--bad)}
-.card.right{border-color:var(--ok);box-shadow:0 0 0 4px rgba(111,207,151,.14),0 0 44px rgba(111,207,151,.22)}
-.card.right .pick{color:var(--ok)}
-.card[disabled]{cursor:default}
-.shake{animation:shake .42s}
-@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-10px)}40%{transform:translateX(9px)}60%{transform:translateX(-6px)}80%{transform:translateX(4px)}}
-.hint{margin:16px 0 0;padding:16px 20px;border-radius:12px;border:1px dashed var(--bad);color:var(--ink);font-size:21px;background:rgba(239,138,114,.07)}
-.hint[hidden]{display:none}
-
-.reveal{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
-.reveal.open{grid-template-rows:1fr}
-.reveal>div{overflow:hidden}
-.coach{margin:26px 0 0;padding:26px 26px 24px;border-radius:16px;background:linear-gradient(160deg,rgba(224,168,58,.16),rgba(224,168,58,.04));border:1px solid rgba(224,168,58,.5)}
+.opt{text-align:left;font:inherit;font-size:21px;line-height:1.65;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:22px 22px 24px;cursor:pointer;transition:transform .18s var(--ease),border-color .18s,box-shadow .18s}
+.opt:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--gold)}
+.opt .pip{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;font-family:var(--serif);font-weight:900;font-size:24px;background:var(--bg);border:1px solid var(--line);color:var(--gold-2);margin:0 10px 10px 0;vertical-align:middle}
+.opt .lb{font-weight:700;vertical-align:middle}
+.opt .tx{display:block}
+.opt[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 0 4px rgba(224,168,58,.16),0 0 40px rgba(224,168,58,.18)}
+.opt[aria-pressed=true] .pip{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
+.again{font-size:20px;color:var(--muted);margin:10px 0 0}
+.coach{margin:22px 0 0;padding:24px 26px;border-radius:16px;background:linear-gradient(160deg,rgba(224,168,58,.16),rgba(224,168,58,.04));border:1px solid rgba(224,168,58,.5);animation:rise .35s var(--ease)}
+.coach[hidden]{display:none}
 .coach .who{font-size:20px;font-weight:700;color:var(--gold-2);letter-spacing:.08em}
-.coach p{margin:8px 0 0;font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.7}
+.coach p{margin:8px 0 0;font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.7}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
-fieldset{border:1px solid var(--line);border-radius:16px;margin:22px 0 0;padding:24px 24px 26px;background:var(--bg-2)}
+fieldset{border:1px solid var(--line);border-radius:16px;margin:26px 0 0;padding:24px 24px 26px;background:var(--bg-2);min-width:0}
 legend{font-size:20px;font-weight:700;color:var(--gold-2);padding:0 10px;letter-spacing:.06em}
-.field{margin:0 0 20px}
+.field{margin:0 0 22px}
 .field:last-child{margin-bottom:0}
-.field label,.field .lab{display:block;font-weight:700;font-size:21px;margin-bottom:8px;line-height:1.5}
-.field label .no,.field .lab .no,.check .no{font-size:20px;color:var(--gold-2);font-weight:700;margin-right:6px;white-space:nowrap}
-.field .help{display:block;font-size:20px;color:var(--muted);margin-top:6px;line-height:1.55}
-input[type=text],input[type=tel],input[type=email],select,textarea{width:100%;font:500 21px/1.5 var(--sans);color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;min-height:56px}
+.field label.lab,.field .lab{display:block;font-weight:700;font-size:21px;margin-bottom:8px;line-height:1.5}
+.no{font-size:20px;color:var(--gold-2);font-weight:700;margin-right:6px;white-space:nowrap}
+.help{display:block;font-size:20px;color:var(--muted);margin-top:6px;line-height:1.55}
+input[type=text],input[type=tel],input[type=email],input[type=number],textarea{width:100%;font:500 21px/1.5 var(--sans);color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:14px 16px;min-height:56px}
 textarea{min-height:110px;resize:vertical}
-select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 26px) 50%,calc(100% - 18px) 50%;background-size:8px 8px;background-repeat:no-repeat;padding-right:48px}
 input::placeholder,textarea::placeholder{color:#8a857a;font-size:20px}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,168,58,.25)}
-.invalid input,.invalid select,.invalid textarea{border-color:var(--bad)}
+input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(224,168,58,.25)}
+.invalid input,.invalid textarea{border-color:var(--bad)}
 .err{display:none;color:var(--bad);font-size:20px;margin-top:6px}
 .invalid .err{display:block}
-.check{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);margin:0 0 12px;cursor:pointer;font-size:21px;line-height:1.6}
+.radios{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border:1.5px solid var(--line);border-radius:999px;background:var(--panel);cursor:pointer;font-size:21px}
+.pill input{width:22px;height:22px;accent-color:var(--gold);margin:0}
+.pill:has(input:checked){border-color:var(--gold);background:rgba(224,168,58,.1)}
+.invalid .pill{border-color:var(--bad)}
+.check{display:grid;grid-template-columns:32px 1fr;gap:12px;align-items:start;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer;font-size:21px;line-height:1.6}
 .check input{width:26px;height:26px;margin:3px 0 0;accent-color:var(--gold)}
 .check:has(input:checked){border-color:var(--gold);background:rgba(224,168,58,.07)}
 .invalid .check{border-color:var(--bad)}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.next-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:22px}
-.next-row .note{font-size:20px;color:var(--muted)}
-.form-alert{display:none;margin-top:14px;font-size:20px;color:var(--bad)}
-.form-alert.show{display:block}
+.optional-tag{display:inline-block;font-size:20px;color:var(--gold-ink);background:var(--gold-2);border-radius:999px;padding:0 12px;margin-left:10px;vertical-align:middle;font-family:var(--sans);letter-spacing:0}
 
 /* marble board */
 .board{margin:0 0 26px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--bg-2)}
@@ -175,32 +161,39 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);bo
 .board .grid i.thu{background:var(--gold-2);border-color:var(--gold-2);box-shadow:0 0 10px rgba(244,201,104,.8)}
 .board p{font-size:20px;color:var(--ink-2);margin:12px 0 0;line-height:1.6}
 .board p b{color:var(--gold-2)}
+.cards-row{display:flex;gap:10px;margin:0 0 22px;flex-wrap:wrap;align-items:center;font-size:20px;color:var(--ink-2)}
+.cards-row i{display:inline-block;width:30px;height:42px;border-radius:5px;background:#e9c046;box-shadow:0 2px 0 rgba(0,0,0,.3)}
+.cards-row i.red{background:#d9453a}
+
+/* A→B */
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 6px}
+.goal-detail{border:1px solid rgba(224,168,58,.45);border-radius:14px;padding:18px 18px 20px;margin:16px 0 0;background:var(--panel)}
+.goal-detail h4{margin:0 0 12px;font-size:22px;font-family:var(--serif);font-weight:900;color:var(--gold-2)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.presets button{font:700 20px var(--sans);padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg-2);color:var(--ink);cursor:pointer}
+.presets button:hover{border-color:var(--gold)}
+.road{margin:18px 0 4px}
+.road .track{position:relative;height:14px;border-radius:99px;background:repeating-linear-gradient(90deg,var(--line) 0 18px,transparent 18px 30px),var(--bg)}
+.road .fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold-2));width:0;transition:width .5s var(--ease)}
+.road .pin{position:absolute;top:50%;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:900 18px var(--serif);border:2px solid var(--bg)}
+.road .pin.a{background:var(--ink);color:var(--bg);transition:left .5s var(--ease)}
+.road .pin.b{background:var(--gold-2);color:var(--gold-ink);left:100%}
+.road .say{font-size:20px;color:var(--ink-2);margin-top:14px;line-height:1.6}
+.road .say b{color:var(--gold-2)}
+.pct-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pct-row label{font-size:20px;color:var(--ink-2)}
+.pct-sum{font-size:20px;color:var(--muted);margin-top:8px}
+.pct-sum.off{color:var(--bad)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 
 /* ---------- report ---------- */
-.report{padding:110px 0 80px;border-top:1px solid var(--line)}
-.locked{border:1px dashed var(--line);border-radius:18px;padding:34px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:var(--bg-2)}
-.locked p{margin:0;color:var(--ink-2)}
-.locked ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:10px}
-.locked li a{font-size:20px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 14px;color:var(--ink)}
-.locked li.done a{border-color:var(--gold);color:var(--gold-2)}
+.report{padding:100px 0 80px;border-top:1px solid var(--line)}
+.missing{border:1px dashed var(--bad);border-radius:16px;padding:22px 24px;margin:0 0 24px;background:rgba(239,138,114,.06)}
+.missing[hidden]{display:none}
+.missing p{margin:0 0 10px}
+.missing ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.missing a{font-size:20px;text-decoration:none;border:1px solid var(--bad);border-radius:999px;padding:4px 14px;color:var(--ink)}
 #reportOut[hidden]{display:none}
-.cert{position:relative;border-radius:22px;overflow:hidden;border:1px solid rgba(224,168,58,.6);margin:34px 0 28px}
-.cert img{width:100%;aspect-ratio:16/8;object-fit:cover;opacity:.55}
-.cert .inner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:radial-gradient(closest-side,rgba(14,16,20,.82),rgba(14,16,20,.55))}
-.cert .t1{font-size:20px;letter-spacing:.3em;color:var(--gold-2);font-weight:700}
-.cert .t2{font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.6vw,62px);line-height:1.2;margin:10px 0}
-.cert .t3{font-size:22px;color:var(--ink-2)}
-.cert .t3 b{color:var(--gold-2)}
-.scores{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-bottom:36px}
-.radar{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:12px}
-.radar svg{width:100%;height:auto}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.tile{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.tile .k{font-size:20px;color:var(--muted)}
-.tile .v{font-family:var(--serif);font-weight:900;font-size:52px;line-height:1.1;color:var(--gold-2);font-variant-numeric:tabular-nums}
-.tile .v small{font-size:22px;color:var(--muted);font-family:var(--sans);font-weight:500}
-.tile .why{font-size:20px;color:var(--ink-2);line-height:1.5}
-.score-note{grid-column:1/-1;font-size:20px;color:var(--muted);margin:0}
 .sheet{background:#f6f2ea;color:#1c1a16;border-radius:18px;padding:40px 44px;margin-bottom:26px}
 .sheet h3{font-family:var(--serif);font-weight:900;font-size:34px;margin:0 0 4px;color:#1c1a16}
 .sheet .meta{font-size:20px;color:#5c564b;margin:0 0 22px}
@@ -209,536 +202,156 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);bo
 .sheet th{width:64px;color:#8a5a00;font-weight:700;white-space:nowrap}
 .sheet td.q{width:38%;color:#4a4439}
 .sheet td.a{font-weight:700;color:#1c1a16;white-space:pre-wrap}
+.sheet td.a.empty{color:#b04a30;font-weight:500}
 .sheet tr.grp td{background:#ece5d6;font-weight:700;color:#5b3c00;padding:8px 10px}
+.sheet .signs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:26px;font-size:20px;color:#4a4439}
+.sheet .signs div{border-top:1px solid #8a8070;padding-top:8px}
 .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);font-size:20px;font-weight:700;padding:14px 24px;border-radius:999px;opacity:0;pointer-events:none;transition:all .25s var(--ease);z-index:90}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);font-size:20px;font-weight:700;padding:14px 24px;border-radius:999px;opacity:0;pointer-events:none;transition:all .25s var(--ease);z-index:90;max-width:calc(100vw - 32px);text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .success{display:none;margin-top:30px;padding:30px;border-radius:18px;border:1px solid var(--ok);background:rgba(111,207,151,.08)}
 .success.show{display:block}
 .success h3{font-family:var(--serif);font-weight:900;font-size:32px;margin:0 0 8px;color:var(--ok)}
 .success ol{margin:10px 0 0;padding-left:1.4em}
 .reset{background:none;border:0;color:var(--muted);font:500 20px var(--sans);text-decoration:underline;cursor:pointer;padding:8px}
+.loading{padding:60px 0;color:var(--muted);text-align:center}
 
-/* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:40px 0 48px;background:var(--bg-2)}
 footer .links{display:flex;flex-wrap:wrap;gap:12px 30px;font-size:20px}
 footer .links a{color:var(--ink-2);text-decoration:none}
 footer .links a b{color:var(--gold-2);font-weight:700}
-footer .links a:hover{color:var(--ink)}
 footer .copy{font-size:20px;color:var(--muted);margin-top:16px}
-
 canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
 
 @media (max-width:960px){
-  .hero-grid,.stage-body,.scores{grid-template-columns:1fr}
-  .stage-fig{position:relative;top:0}
-  .steps{grid-template-columns:1fr 1fr}
-  .step:nth-child(n){margin-top:0}
-  .bar-cta{display:none}
+  .hero-grid,.card-body{grid-template-columns:1fr}
+  .card-fig{position:relative;top:0}
 }
 @media (max-width:640px){
   :root{--bar:68px}
   body{font-size:21px}
-  .wrap{padding:0 18px}
+  .wrap{padding:0 16px}
   .brand{font-size:20px}
   .brand .long{display:none}
-  .track .end{display:none}
-  .track .seg{max-width:14px}
-  .dot{width:36px;height:36px}
   .topbar .wrap{gap:10px}
   .hero{padding-top:40px}
   .hero .lede{font-size:23px}
-  .preframe{grid-template-columns:1fr;gap:6px}
-  .preframe .mark{font-size:80px}
-  .steps,.choices,.row2,.tiles{grid-template-columns:1fr}
-  .card{min-height:0}
-  .stage{padding-top:70px}
-  .stage-head{grid-template-columns:1fr;gap:4px}
-  .numeral{font-size:96px}
+  .slogan{grid-template-columns:1fr;gap:6px}
+  .slogan .mark{font-size:80px}
+  .purpose,.choices,.row2,.goals{grid-template-columns:1fr}
+  .pct-row{grid-template-columns:1fr 1fr}
+  .deck-grid{grid-template-columns:1fr 1fr}
+  .cardsec{padding-top:70px}
+  .card-head{grid-template-columns:1fr;gap:4px}
+  .numeral{font-size:90px}
+  .ask{font-size:26px}
+  fieldset{padding:18px 14px 20px}
   .board .grid{grid-template-columns:repeat(14,1fr)}
-  .locked{grid-template-columns:1fr}
   .sheet{padding:24px 18px}
   .sheet table,.sheet tbody,.sheet tr,.sheet td,.sheet th{display:block;width:auto}
   .sheet tr{border-top:1px solid #d8d1c3;padding:10px 0}
   .sheet th,.sheet td{border:0;padding:2px 0}
-  .cert img{aspect-ratio:4/5}
+  .sheet td.q{width:auto}
+  .sheet .signs{grid-template-columns:1fr}
   .btn{width:100%}
 }
-@media (max-width:370px){.brand{display:none}.track .seg{max-width:8px}}
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-}
+@media (max-width:370px){.brand{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 @media print{
-  body{background:#fff;color:#000}
-  .topbar,.hero,.ladder,.stage,footer,.actions,.success,.cert,.scores,#fx,.toast,.report>.wrap>header,.locked{display:none!important}
+  body{background:#fff;color:#000;font-size:14px}
+  .topbar,.hero,.deck,.cardsec,footer,.actions,.success,.missing,#fx,.toast,.report>.wrap>header,.reset{display:none!important}
   .report{padding:0;border:0}
-  #reportOut{display:block!important}
   .sheet{padding:0;border-radius:0;background:#fff}
+  .sheet table{font-size:13px}
 }
 </style>
 </head>
 <body>
-
-<header class="topbar">
+<header class="topbar" id="top">
   <div class="wrap">
-    <a class="brand" href="#top">入會<b>試煉</b><span class="long">・大樹教練</span></a>
-    <nav class="track" aria-label="闖關進度">
-      <span class="end lit" aria-hidden="true">A</span>
-      <span class="seg lit" aria-hidden="true"></span>
-      <a class="dot" href="#stage-1" data-dot="1" aria-label="第一關 定位迷霧">1</a><span class="seg" data-seg="1"></span>
-      <a class="dot" href="#stage-2" data-dot="2" aria-label="第二關 跨越鴻溝">2</a><span class="seg" data-seg="2"></span>
-      <a class="dot" href="#stage-3" data-dot="3" aria-label="第三關 時間試煉">3</a><span class="seg" data-seg="3"></span>
-      <a class="dot" href="#stage-4" data-dot="4" aria-label="第四關 盟友盛宴">4</a><span class="seg" data-seg="4"></span>
-      <a class="dot" href="#stage-5" data-dot="5" aria-label="第五關 黃金席位">5</a><span class="seg" data-seg="5"></span>
-      <span class="end" id="endB" aria-hidden="true">B</span>
-    </nav>
-    <a class="bar-cta" href="#report">我的訪談書</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="drop" aria-label="展開關卡清單">☰</button>
-  </div>
-  <div class="drop" id="drop">
-    <a href="#stage-1" data-m="1"><span>壹</span>定位迷霧｜專科醫師的抉擇</a>
-    <a href="#stage-2" data-m="2"><span>貳</span>跨越鴻溝｜A 點到 B 點的橋</a>
-    <a href="#stage-3" data-m="3"><span>參</span>時間試煉｜168 小時的彈珠孔</a>
-    <a href="#stage-4" data-m="4"><span>肆</span>盟友盛宴｜自帶私房菜</a>
-    <a href="#stage-5" data-m="5"><span>伍</span>黃金席位｜VIP 門票</a>
-    <a href="#report" class="drop-cta">看我的入會訪談書</a>
+    <a class="brand" href="#top">說完故事<b>・</b><span class="long">完成入會訪談</span></a>
+    <div class="prog" aria-label="填寫進度"><div class="bar"><i id="progBar"></i></div><span class="pct" id="progPct">0%</span></div>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drop">卡牌 ☰</button>
+    <nav class="drop" id="drop" aria-label="卡牌目錄"></nav>
   </div>
 </header>
 
-<main id="top">
+<main>
 <section class="hero">
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="eyebrow">大樹教練 · BNI 入會訪談</div>
-        <h1>商務啟航：<em><span class="nw">品牌信任的</span><span class="nw">試金石</span></em></h1>
-        <p class="lede">不背生硬教條，用 5 個故事測出你的商務影響力。每一關做一個商業抉擇，答對就解鎖教練觀點，順手寫下你的事業資料。</p>
+        <div class="eyebrow">BNI 入會訪談・大樹教練</div>
+        <h1>說完故事，<em>就完成入會訪談</em></h1>
+        <p class="lede">每一張卡牌，都是 BNI 這場信任遊戲的一條規則。讀完故事、選一選、寫下你的答案，入會訪談表就自動寫好了。</p>
         <ul class="chips">
-          <li><b>5</b> 個商業抉擇故事</li>
-          <li>手機 <b>8～10</b> 分鐘</li>
-          <li>自動完成訪談表 <b>25</b> 題</li>
+          <li><b>76</b> 個國家</li>
+          <li><b>1 萬多</b>個分會</li>
+          <li><b>30 幾萬</b>名商務人士</li>
+          <li id="chipCards">故事卡牌</li>
         </ul>
         <div class="btns">
-          <a class="btn btn-gold" href="#stage-1" id="startBtn">開始商務試煉 →</a>
-          <a class="btn btn-ghost" href="#ladder">先看怎麼玩</a>
+          <a class="btn btn-gold" href="#deck">開始讀卡牌</a>
+          <a class="btn btn-ghost" href="#report">看我的訪談書</a>
         </div>
       </div>
       <figure class="hero-fig">
-        <img data-slot="IMG-001" src="images/IMG-001.webp" width="1000" height="563" alt="清晨金色陽光灑進商務宴會廳，長桌上留著一個專屬的空位">
-        <figcaption>一張長桌、一群老闆，還有一個為你保留的位子。</figcaption>
+        <img src="images/IMG-001.webp" width="1000" height="563" alt="清晨金色陽光灑進商務宴會廳，長桌上留著一個專屬的空位">
+        <figcaption>一張為新夥伴保留的位子。</figcaption>
       </figure>
     </div>
 
-    <div class="preframe">
+    <div class="slogan">
       <div class="mark" aria-hidden="true">「</div>
       <div>
-        <blockquote>因為我不在您的領域，我問的都是消費者的笨問題。</blockquote>
-        <p>大家聚在一起打牌，有人玩大老二、有人玩 21 點，這場牌局根本打不下去。入會訪談不是審查你，而是在發牌前，確認每一位入局的老闆都玩同一套規則、站在同樣的信用水位。接下來的五個故事，就是這套規則。</p>
-        <cite>— 大樹教練</cite>
+        <blockquote>入會訪談不是審查，而是深度了解即將加入團隊的會員夥伴狀態。</blockquote>
+        <p>就像開車上路前要先拿駕照：技術不必馬上很厲害，但要看得懂紅綠燈。BNI 是 76 個國家、30 幾萬名商務人士一起玩的「信任」團隊遊戲，下場之前，我們把規則講清楚。</p>
+        <div class="purpose">
+          <div><b>目的一</b><p>了解你過去用什麼方式完成生意。</p></div>
+          <div><b>目的二</b><p>說明 BNI 這場遊戲要怎麼玩。</p></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="ladder" id="ladder">
+<section class="deck" id="deck">
   <div class="wrap">
     <div class="eyebrow">怎麼玩</div>
-    <h2>四層階梯，一層一層往上走</h2>
-    <p class="intro">每一關先讀故事，再從兩張牌裡選一張。選錯不扣分，教練會給你提示；選對就打開教練觀點和這一關要填的資料。五關走完，你的入會訪談書就寫好了。</p>
-    <div class="steps">
-      <div class="step">
-        <div class="lv">第一層</div>
-        <h3>降防與同頻</h3>
-        <div class="en">Pre-framing</div>
-        <p>先說好：我問的是消費者的笨問題。放下防備，才聊得深。</p>
-        <div class="tags"><a href="#top">開場</a></div>
-      </div>
-      <div class="step">
-        <div class="lv">第二層</div>
-        <h3>做減法與定位</h3>
-        <div class="en">Focus &amp; Positioning</div>
-        <p>不當雜貨店，當專科名醫。用年資和數據說出你的獨門賣點。</p>
-        <div class="tags"><a href="#stage-1">第一關</a></div>
-      </div>
-      <div class="step">
-        <div class="lv">第三層</div>
-        <h3>破局的橋樑</h3>
-        <div class="en">The Bridge</div>
-        <p>從 A 點的好產品，走到 B 點的大成果。破解缺客戶、缺人才、缺伯樂。</p>
-        <div class="tags"><a href="#stage-2">第二關</a></div>
-      </div>
-      <div class="step">
-        <div class="lv">第四層</div>
-        <h3>底線與承諾</h3>
-        <div class="en">Commitment</div>
-        <p>出席紀律、直銷紅線、席位買斷、家人支持。全球同一套遊戲規則。</p>
-        <div class="tags"><a href="#stage-3">第三關</a><a href="#stage-4">第四關</a><a href="#stage-5">第五關</a></div>
-      </div>
-    </div>
+    <h2>一張卡牌，一條遊戲規則</h2>
+    <p class="intro">每張卡先讀故事（有教練錄音的可以直接聽），再從 A、B 兩張牌選一張，看看教練怎麼說。可以一直換著選，沒有標準答案。最後寫下你的答案，讀完全部卡牌，你就是懂 BNI 規則的高手。</p>
+    <ol class="deck-grid" id="deckGrid"></ol>
   </div>
 </section>
 
 <form data-works-form="bni-story-interview" id="mainForm" novalidate>
-<input type="hidden" name="s1_first_try" value="">
-<input type="hidden" name="s2_first_try" value="">
-<input type="hidden" name="s3_first_try" value="">
-<input type="hidden" name="s4_first_try" value="">
-<input type="hidden" name="s5_first_try" value="">
-<input type="hidden" name="score_focus" value="">
-<input type="hidden" name="score_discipline" value="">
-<input type="hidden" name="score_teamwork" value="">
-<input type="hidden" name="score_maturity" value="">
 <input type="hidden" name="interview_text" value="">
+<div id="cards"><p class="loading wrap">卡牌載入中…</p></div>
 
-<!-- ============ 第一關 ============ -->
-<section class="stage" id="stage-1" data-stage="1">
-  <div class="wrap">
-    <div class="stage-head">
-      <div class="numeral" aria-hidden="true">壹</div>
-      <div>
-        <div class="kicker">第一關・定位迷霧</div>
-        <h2>專科醫師的抉擇</h2>
-        <div class="q">本關完成訪談表第 3、4、5、6 題</div>
-      </div>
-    </div>
-    <div class="stage-body">
-      <figure class="stage-fig">
-        <img data-slot="IMG-002" src="images/IMG-002.webp" width="1000" height="750" loading="lazy" alt="商務宴會中，人群轉向一位沉穩的心臟專科醫師">
-        <figcaption>救命關頭，大家只相信專精到極致的人。</figcaption>
-      </figure>
-      <div>
-        <p class="story">你身處一個聚集數百位企業老闆的商務宴會。現場有兩位醫生正在發表簡報，第一位說：<q>我從頭頂看到腳底，內外科樣樣皆通</q>；第二位說：<q>我這輩子只做心臟血管繞道手術，已累積 20 年實戰經驗</q>。突然間，一位富商劇烈胸痛倒地——群眾會毫不猶豫衝向哪一位？</p>
-        <p class="ask">你會衝向誰？</p>
-        <div class="choices" role="group" aria-label="第一關選項">
-          <button type="button" class="card" data-correct="0"><span class="pip">A</span>衝向樣樣精通的通才醫生，感覺服務比較全面。<span class="pick">選這張</span></button>
-          <button type="button" class="card" data-correct="1"><span class="pip">B</span>毫不猶豫衝向心臟專科名醫！救命關頭，大家只相信「專精極致」的專家。<span class="pick">選這張</span></button>
-        </div>
-        <p class="hint" hidden aria-live="polite">停一下。富商倒地的那一刻，沒有人會想「這位比較全面」。想想看：夥伴在市場上聽到一個需求時，第一秒會想起的，是哪一種人？</p>
-        <div class="reveal"><div>
-          <div class="coach">
-            <div class="who">大樹教練觀點</div>
-            <p>完全正確！「做減法才是做品牌。」很多人以為業務包山包海才賺得多，但在高階商務世界裡，定位越聚焦，別人遇到案子時，才會在第一秒鐘想起你。</p>
-          </div>
-          <fieldset>
-            <legend>寫下你的專科定位</legend>
-            <div class="field"><label for="q3"><span class="no">第 3 題</span>你的專科標籤（專業類別定位）</label>
-              <input type="text" id="q3" name="q3_specialty" required maxlength="40" placeholder="例如：中小企業商標申請與品牌保護">
-              <span class="err">請寫下你的專科標籤，越聚焦越好。</span></div>
-            <div class="field"><label for="q4"><span class="no">第 4 題</span>代表你資歷的具體數據</label>
-              <input type="text" id="q4" name="q4_credentials" required maxlength="80" placeholder="例如：執業 12 年、經手 800 件以上商標">
-              <span class="help">年資、案例數、證照，能用數字就用數字。</span>
-              <span class="err">請寫下至少一個具體數據。</span></div>
-            <div class="field"><label for="q5"><span class="no">第 5 題</span>你的主要產品或服務</label>
-              <input type="text" id="q5" name="q5_products" required maxlength="80" placeholder="例如：商標檢索、申請代理、侵權處理">
-              <span class="err">請寫下你的主要產品或服務。</span></div>
-            <div class="field"><label for="q6"><span class="no">第 6 題</span>你的獨特賣點與核心理念（一句話打動人心）</label>
-              <textarea id="q6" name="q6_usp" required maxlength="160" placeholder="例如：讓每個用心做出來的品牌，都不會被別人搶走名字。"></textarea>
-              <span class="err">請用一句話寫下你的獨特賣點。</span></div>
-          </fieldset>
-          <div class="next-row"><button type="button" class="btn btn-gold next" data-next="2">確認並進入下一關 →</button><span class="note">進度 +20%</span></div>
-          <p class="form-alert" role="alert">還有欄位沒填好，請看紅字提示。</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 第二關 ============ -->
-<section class="stage" id="stage-2" data-stage="2">
-  <div class="wrap">
-    <div class="stage-head">
-      <div class="numeral" aria-hidden="true">貳</div>
-      <div>
-        <div class="kicker">第二關・跨越鴻溝</div>
-        <h2>從 A 點抵達 B 點的商務橋樑</h2>
-        <div class="q">本關完成訪談表第 7～13 題</div>
-      </div>
-    </div>
-    <div class="stage-body">
-      <figure class="stage-fig">
-        <img data-slot="IMG-003" src="images/IMG-003.webp" width="1000" height="750" loading="lazy" alt="一座金色的橋跨越峽谷，從左邊的 A 點懸崖通往右邊的 B 點城市">
-        <figcaption>靠自己，你已經走到懸崖邊；過去，需要一座橋。</figcaption>
-      </figure>
-      <div>
-        <p class="story">你手握極具競爭力的好技術或創新產品（你在 A 點），終極目標是讓全台各大連鎖通路與企業客戶大規模採購買單（抵達 B 點）。身邊有位朋友建議你：<q>既然產品這麼厲害，你就自己兼做業務、自己跑陌生拜訪，省下所有行銷成本，靠自己最實在！</q></p>
-        <p class="ask">你會怎麼回答他？</p>
-        <div class="choices" role="group" aria-label="第二關選項">
-          <button type="button" class="card" data-correct="1"><span class="pip">A</span>不可行！人的時間與專業有限，靠自己研發已到極限。跨越鴻溝需要一座商務橋樑，解決「缺客戶、缺人才、缺伯樂」三大瓶頸。<span class="pick">選這張</span></button>
-          <button type="button" class="card" data-correct="0"><span class="pip">B</span>有道理！創業者就是要校長兼撞鐘，全部靠自己單打獨鬥。<span class="pick">選這張</span></button>
-        </div>
-        <p class="hint" hidden aria-live="polite">校長兼撞鐘，最多撐到你一個人的極限。研發出好產品的你已經站在 A 點，要到 B 點，需要的是一座橋，不是更拚命的雙腿。</p>
-        <div class="reveal"><div>
-          <div class="coach">
-            <div class="who">大樹教練觀點</div>
-            <p>一語中的！這就是從 A 點到 B 點的商務橋樑。靠自己你已經研發出好產品，但跨越鴻溝需要團隊。在 BNI，各行各業的理事長、社長就是你的業務副總，替你打開原本接觸不到的客戶通路。</p>
-          </div>
-          <fieldset>
-            <legend>畫出你的橋</legend>
-            <div class="row2">
-              <div class="field"><label for="q7"><span class="no">第 7 題</span>客戶來源結構</label>
-                <select id="q7" name="q7_client_source" required>
-                  <option value="">請選擇</option>
-                  <option>緣故介紹為主（約 8：2）</option>
-                  <option>緣故與陌生開發各半（約 5：5）</option>
-                  <option>陌生開發為主（約 2：8）</option>
-                  <option>多數來自網路與廣告</option>
-                </select>
-                <span class="err">請選一個最接近的比例。</span></div>
-              <div class="field"><label for="q8"><span class="no">第 8 題</span>團隊規模</label>
-                <select id="q8" name="q8_team_size" required>
-                  <option value="">請選擇</option>
-                  <option>個人工作室</option>
-                  <option>2～5 人</option>
-                  <option>6～20 人</option>
-                  <option>21～50 人</option>
-                  <option>50 人以上</option>
-                </select>
-                <span class="err">請選擇團隊規模。</span></div>
-            </div>
-            <div class="field"><label for="q9"><span class="no">第 9 題</span>你最理想的客戶長什麼樣子？</label>
-              <input type="text" id="q9" name="q9_ideal_client" required maxlength="80" placeholder="例如：剛開第二家店、準備做加盟的餐飲老闆">
-              <span class="err">請描述你的理想客戶。</span></div>
-            <div class="field"><label for="q10"><span class="no">第 10 題</span>透過商務團隊合作，你設定一年內增加多少營業額或案量？</label>
-              <input type="text" id="q10" name="q10_annual_goal" required maxlength="60" placeholder="例如：一年多 300 萬營業額，或多 40 件案子">
-              <span class="err">請寫下一個具體目標。</span></div>
-            <div class="field"><label for="q11"><span class="no">第 11 題</span>最容易與你組成產業鏈的 3 個上下游行業</label>
-              <input type="text" id="q11" name="q11_power_team" required maxlength="80" placeholder="例如：會計師、品牌設計、律師">
-              <span class="err">請寫下 3 個行業。</span></div>
-            <div class="field"><label for="q12"><span class="no">第 12 題</span>你最想被引薦認識的對象</label>
-              <input type="text" id="q12" name="q12_dream_referral" required maxlength="80" placeholder="例如：連鎖藥局的採購經理">
-              <span class="help">具體到行業、職位，甚至公司名稱，夥伴才幫得上忙。</span>
-              <span class="err">請寫下你最想認識的對象。</span></div>
-            <div class="field" data-group="q13"><span class="lab"><span class="no">第 13 題</span>你現在最想破解的瓶頸（可複選）</span>
-              <label class="check"><input type="checkbox" name="q13_bottleneck" value="缺客戶"><span>缺客戶：好產品還沒遇到對的買家</span></label>
-              <label class="check"><input type="checkbox" name="q13_bottleneck" value="缺人才"><span>缺人才：找不到能一起打仗的夥伴</span></label>
-              <label class="check"><input type="checkbox" name="q13_bottleneck" value="缺伯樂"><span>缺伯樂：需要有人看見並拉你一把</span></label>
-              <span class="err">請至少勾一項。</span></div>
-          </fieldset>
-          <div class="next-row"><button type="button" class="btn btn-gold next" data-next="3">確認並進入下一關 →</button><span class="note">進度 +20%</span></div>
-          <p class="form-alert" role="alert">還有欄位沒填好，請看紅字提示。</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 第三關 ============ -->
-<section class="stage" id="stage-3" data-stage="3">
-  <div class="wrap">
-    <div class="stage-head">
-      <div class="numeral" aria-hidden="true">參</div>
-      <div>
-        <div class="kicker">第三關・時間試煉</div>
-        <h2>週四早晨，168 小時的彈珠孔</h2>
-        <div class="q">本關完成訪談表第 18～21 題</div>
-      </div>
-    </div>
-    <div class="stage-body">
-      <figure class="stage-fig">
-        <img data-slot="IMG-004" src="images/IMG-004.webp" width="1000" height="750" loading="lazy" alt="一塊有 168 個孔的彈珠台，清晨光線下只有一顆彈珠落進同一個孔">
-        <figcaption>一週 168 個孔，團隊只跟你要 2 個。</figcaption>
-      </figure>
-      <div>
-        <div class="board" aria-hidden="true">
-          <div class="grid" id="marbles"></div>
-          <p>一格代表一小時，一週共 <b>168</b> 格。亮起來的 <b>2</b> 格，是週四早上 7:00 的例會。</p>
-        </div>
-        <p class="story">這支精銳商務部隊約定在每週四<q>早上 7:00</q>開會。有位朋友納悶：<q>為什麼要挑這麼痛苦的時間？改成中午吃牛排、晚上喝啤酒開會不好嗎？</q>另一位朋友甚至說：<q>如果重要客戶臨時找我，我當然要放會議鴿子，跑去簽單啊！</q></p>
-        <p class="ask">你站哪一邊？</p>
-        <div class="choices" role="group" aria-label="第三關選項">
-          <button type="button" class="card" data-correct="0"><span class="pip">A</span>晚上開會氣氛好！客戶臨時叫我就該隨傳隨到，這才叫重視業績。<span class="pick">選這張</span></button>
-          <button type="button" class="card" data-correct="1"><span class="pip">B</span>早上 7:00 是唯一不干擾賺錢的黃金時段！如果意外總是掉進週四早上同一個彈珠孔，說明這個人在商業上缺乏穩定信用。<span class="pick">選這張</span></button>
-        </div>
-        <p class="hint" hidden aria-live="polite">一週有 168 小時，團隊只要你 2 小時。如果「剛好有事」總是落在週四早上，夥伴還敢把重要的客戶交給你嗎？</p>
-        <div class="reveal"><div>
-          <div class="coach">
-            <div class="who">大樹教練觀點</div>
-            <p>非常精闢！沒有客戶會在清晨 6:30 約你談 300 萬的合約。早起出席，代表你對自己的紀律要求與健康形象。真的遇到不可抗力（生病或出差），安排合格代理人出席，就是對自己專屬席位負責任的最高展現。</p>
-          </div>
-          <fieldset>
-            <legend>寫下你的紀律承諾</legend>
-            <div class="field" data-group="q18"><label class="check"><input type="checkbox" name="q18_core_commitments" value="同意"><span><span class="no">第 18 題</span>我了解入會後的會員承諾（出席、引薦、準時、培訓、誠信），並願意遵守。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-            <div class="field" data-group="q19"><label class="check"><input type="checkbox" name="q19_attendance" value="同意"><span><span class="no">第 19 題</span>我完全理解並承諾遵守「滾動六個月內缺席不得超過 3 次」的紀律規範。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-            <div class="field" data-group="q20"><label class="check"><input type="checkbox" name="q20_substitute" value="同意"><span><span class="no">第 20 題</span>當我因故無法親自出席時，我承諾會安排合格代理人代表出席。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-            <div class="field" data-group="q21"><label class="check"><input type="checkbox" name="q21_training" value="同意"><span><span class="no">第 21 題</span>我會積極參與每週學習與 MSP 系統培訓，不當商務「無照駕駛」。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-          </fieldset>
-          <div class="next-row"><button type="button" class="btn btn-gold next" data-next="4">確認並進入下一關 →</button><span class="note">進度 +20%</span></div>
-          <p class="form-alert" role="alert">還有承諾沒勾選，請看紅字提示。</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 第四關 ============ -->
-<section class="stage" id="stage-4" data-stage="4">
-  <div class="wrap">
-    <div class="stage-head">
-      <div class="numeral" aria-hidden="true">肆</div>
-      <div>
-        <div class="kicker">第四關・盟友盛宴</div>
-        <h2>自帶私房菜的商業聚會</h2>
-        <div class="q">本關完成訪談表第 14、15、16、22 題</div>
-      </div>
-    </div>
-    <div class="stage-body">
-      <figure class="stage-fig">
-        <img data-slot="IMG-005" src="images/IMG-005.webp" width="1000" height="750" loading="lazy" alt="一張擺滿各家招牌菜的長桌，老闆們舉杯交流">
-        <figcaption>每個人都端出自己的拿手菜，沒有人空手來。</figcaption>
-      </figure>
-      <div>
-        <p class="story">分會舉辦了一場盛大的各行各業 Potluck（一人帶一道私房菜）。大家端出自家餐廳的招牌牛排、手作甜點與精品咖啡，彼此交流、交換大量訂單。這時，有一位客人空手前來，一坐下就對全場老闆發傳單：<q>你們開店做生意太辛苦了！把店都收掉，通通跟我去加入某某傳直銷組織，保證大家躺著賺大錢！</q></p>
-        <p class="ask">這位客人該怎麼辦？</p>
-        <div class="choices" role="group" aria-label="第四關選項">
-          <button type="button" class="card" data-correct="1"><span class="pip">A</span>這是絕對的商業紅線！大家來是為了壯大自己的事業，不是來當別人的下線。銷售好產品完全歡迎，拉人發展組織請立刻離席。<span class="pick">選這張</span></button>
-          <button type="button" class="card" data-correct="0"><span class="pip">B</span>大家都是朋友嘛！他在會場裡拉人做下線也是他的自由，不該限制。<span class="pick">選這張</span></button>
-        </div>
-        <p class="hint" hidden aria-live="polite">想想交通規則：闖紅燈被罰，不是政府要管你，是為了保護整條馬路。在會場拉下線，會讓每位老闆辛苦建立的引薦信任，一起出車禍。</p>
-        <div class="reveal"><div>
-          <div class="coach">
-            <div class="who">大樹教練觀點</div>
-            <p>這就是 BNI 的立會天條！我們是「老闆的商業聯盟」。我們不是叫你來做 BNI 或做直銷，而是讓你在世界級的系統裡，實現你自己的商業夢想。掛羊頭賣狗肉，只會摧毀整個團隊的信任基礎。</p>
-          </div>
-          <fieldset>
-            <legend>你帶來的那道菜</legend>
-            <div class="field"><label for="q14"><span class="no">第 14 題</span>你可以貢獻給夥伴的資源</label>
-              <textarea id="q14" name="q14_contribution" required maxlength="160" placeholder="例如：每月一場品牌講座的場地、200 位餐飲業老闆的人脈"></textarea>
-              <span class="help">人脈、場地、專業、通路，都算。</span>
-              <span class="err">請寫下你能帶來的資源。</span></div>
-            <div class="field"><label for="q15"><span class="no">第 15 題</span>你願意擔任分會的領導角色嗎？</label>
-              <select id="q15" name="q15_leadership" required>
-                <option value="">請選擇</option>
-                <option>願意，現在就可以承擔</option>
-                <option>入會半年、熟悉之後願意</option>
-                <option>先專心當好會員，之後再說</option>
-              </select>
-              <span class="err">請選擇一項。</span></div>
-            <div class="field"><label for="q16"><span class="no">第 16 題</span>你希望一起塑造什麼樣的分會文化？</label>
-              <input type="text" id="q16" name="q16_culture" required maxlength="80" placeholder="例如：準時、敢給真話、先付出再收穫">
-              <span class="err">請寫下你心中的分會文化。</span></div>
-            <div class="field" data-group="q22"><label class="check"><input type="checkbox" name="q22_no_mlm" value="同意"><span><span class="no">第 22 題</span>我完全知悉並承諾遵守：在分會內可以宣傳銷售產品與服務，但嚴禁增員、拉會員發展多層次行銷組織，違者無異議放棄會籍。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-          </fieldset>
-          <div class="next-row"><button type="button" class="btn btn-gold next" data-next="5">確認並進入下一關 →</button><span class="note">進度 +20%</span></div>
-          <p class="form-alert" role="alert">還有欄位沒填好，請看紅字提示。</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 第五關 ============ -->
-<section class="stage" id="stage-5" data-stage="5">
-  <div class="wrap">
-    <div class="stage-head">
-      <div class="numeral" aria-hidden="true">伍</div>
-      <div>
-        <div class="kicker">第五關・黃金席位</div>
-        <h2>演唱會第一排的 VIP 門票</h2>
-        <div class="q">本關完成訪談表第 1、2、17、23、24、25 題</div>
-      </div>
-    </div>
-    <div class="stage-body">
-      <figure class="stage-fig">
-        <img data-slot="IMG-006" src="images/IMG-006.webp" width="1000" height="750" loading="lazy" alt="演唱會第一排，一個被金色光線照亮的專屬座位，椅背上放著一張 VIP 票">
-        <figcaption>這個位子只為你保留，不會再賣給別人。</figcaption>
-      </figure>
-      <div>
-        <p class="story">通過層層考驗後，分會決定為你關上所有同業競爭者的大門，把分會唯一的「專業席位」頒給你，並開通全球 76 國的後台連線。這時主持人告訴你這張門票的規則——就像你買了一張張學友演唱會第一排的 VIP 門票……</p>
-        <p class="ask">這張票的規則，你怎麼理解？</p>
-        <div class="choices" role="group" aria-label="第五關選項">
-          <button type="button" class="card" data-correct="0"><span class="pip">A</span>如果我買了票，演唱會當天睡過頭沒去，我有權要求主辦單位全額退費。<span class="pick">選這張</span></button>
-          <button type="button" class="card" data-correct="1"><span class="pip">B</span>席位已經為我專屬保留、排他鎖定，主辦單位無法再賣給別人。這是一筆全力以赴的承諾性投資，中途退出不退費。<span class="pick">選這張</span></button>
-        </div>
-        <p class="hint" hidden aria-live="polite">演唱會那天你沒到，那個位子也沒有賣給別人——它整晚都替你空著。席位是為你排他鎖定的，這是一份承諾，不是試用。</p>
-        <div class="reveal"><div>
-          <div class="coach">
-            <div class="who">大樹教練觀點</div>
-            <p>恭喜你展現了頂尖企業家的大將之風！這筆費用買斷的是一整年的專業獨家席位與全球系統使用權。這份承諾代表你不是來試水溫的，而是準備好跟一群優秀老闆並肩作戰。恭喜你通過所有試煉！</p>
-          </div>
-          <fieldset>
-            <legend>簽下你的席位</legend>
-            <div class="field" data-group="q23"><label class="check"><input type="checkbox" name="q23_fee_terms" value="同意"><span><span class="no">第 23 題</span>我確認全台統一費用標準（首年合計 39,800 元），同意席位買斷不退費條款與場地費分攤。</span></label><span class="err">這一項需要勾選才能繼續。</span></div>
-            <div class="row2">
-              <div class="field"><label for="q1"><span class="no">第 1 題</span>申請人法定全名</label>
-                <input type="text" id="q1" name="q1_name" required maxlength="30" autocomplete="name" placeholder="與身分證相同">
-                <span class="err">請填寫全名。</span></div>
-              <div class="field"><label for="q17"><span class="no">第 17 題</span>家人對你入會的支持度</label>
-                <select id="q17" name="q17_family_support" required>
-                  <option value="">請選擇</option>
-                  <option>非常支持</option>
-                  <option>支持</option>
-                  <option>還沒跟家人討論</option>
-                  <option>家人有些疑慮</option>
-                </select>
-                <span class="err">請選擇一項。</span></div>
-            </div>
-            <div class="field"><label for="q2"><span class="no">第 2 題</span>公司法定全名與職稱</label>
-              <input type="text" id="q2" name="q2_company_title" required maxlength="80" autocomplete="organization" placeholder="例如：大樹品牌顧問有限公司／負責人">
-              <span class="err">請填寫公司全名與職稱。</span></div>
-            <div class="row2">
-              <div class="field"><label for="q24p"><span class="no">第 24 題</span>聯絡電話</label>
-                <input type="tel" id="q24p" name="q24_phone" required inputmode="tel" autocomplete="tel" placeholder="0912-345-678">
-                <span class="err">請填寫正確的電話，例如 0912-345-678 或 02-2345-6789。</span></div>
-              <div class="field"><label for="q24e"><span class="no">第 24 題</span>電子郵件</label>
-                <input type="email" id="q24e" name="q24_email" required autocomplete="email" placeholder="name@company.com">
-                <span class="err">請填寫正確的 Email。</span></div>
-            </div>
-            <div class="field"><label for="q25"><span class="no">第 25 題</span>推薦人姓名</label>
-              <input type="text" id="q25" name="q25_referrer" required maxlength="30" placeholder="邀請你來的夥伴">
-              <span class="err">請填寫推薦人姓名。</span></div>
-            <div class="field" data-group="sign"><label class="check"><input type="checkbox" name="q25_signature" value="同意"><span><span class="no">簽署</span>我確認以上資料屬實，並以此作為正式申請的數位簽名。</span></label><span class="err">請勾選以完成簽署。</span></div>
-          </fieldset>
-          <div class="next-row"><button type="button" class="btn btn-gold next" data-next="report">生成我的入會訪談書 →</button><span class="note">進度 100%</span></div>
-          <p class="form-alert" role="alert">還有欄位沒填好，請看紅字提示。</p>
-        </div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 報告 ============ -->
 <section class="report" id="report">
   <div class="wrap">
     <header>
-      <div class="eyebrow">最終報告</div>
+      <div class="eyebrow">最後一步</div>
       <h2>我的入會訪談書</h2>
+      <p style="color:var(--ink-2);margin:0 0 26px">照 BNI 正式入會訪談表的順序排好，委員會一看就對得上。</p>
     </header>
-    <div class="locked" id="locked">
-      <div>
-        <p id="lockedMsg">完成五關之後，這裡會自動生成你的商業戰鬥力雷達圖、專科旗手證書，以及完整的 25 題入會訪談表。</p>
-        <ul id="lockedList"></ul>
-      </div>
-      <a class="btn btn-gold" href="#stage-1" id="lockedGo">從第一關開始</a>
+    <div class="missing" id="missing" hidden>
+      <p>還有幾題沒填，點一下就會帶你過去：</p>
+      <ul id="missingList"></ul>
     </div>
-
+    <div class="btns" style="margin-bottom:26px"><button type="button" class="btn btn-gold" id="buildBtn">產生我的入會訪談書</button></div>
     <div id="reportOut" hidden>
-      <div class="cert" id="cert">
-        <img data-slot="IMG-007" src="images/IMG-007.webp" width="1000" height="563" loading="lazy" alt="深色底上的金色桂冠與星形徽章證書框">
-        <div class="inner">
-          <div class="t1">CERTIFIED</div>
-          <div class="t2"><span class="nw">獲認證的專科級</span><span class="nw">商業旗手</span></div>
-          <div class="t3"><b id="certName">—</b>・<span id="certTag">—</span></div>
-          <div class="t3" id="certDate"></div>
-        </div>
-      </div>
-
-      <div class="scores">
-        <div class="radar"><svg id="radar" viewBox="0 0 520 480" role="img" aria-label="商業戰鬥力雷達圖"></svg></div>
-        <div class="tiles" id="tiles"></div>
-        <p class="score-note">分數由你在每一關的第一個選擇，加上資料填寫的完整度計算，是互動回饋，不是審查結果。</p>
-      </div>
-
       <div class="sheet" id="sheet">
-        <h3>BNI 入會審查訪談表</h3>
+        <h3>BNI 入會訪談表</h3>
         <p class="meta" id="sheetMeta"></p>
         <table><tbody id="sheetBody"></tbody></table>
+        <div class="signs"><div>申請人簽名：</div><div>訪談人／委員會簽名：</div></div>
       </div>
-
       <div class="actions">
         <button type="button" class="btn btn-gold" id="copyBtn">一鍵複製完整訪談記錄</button>
         <button type="button" class="btn btn-ghost" id="printBtn">列印／存為 PDF</button>
-        <button type="button" class="btn btn-ghost" id="shareBtn">分享這個試煉</button>
-        <button type="submit" class="btn btn-gold" id="submitBtn">送交分會秘書審核</button>
+        <button type="button" class="btn btn-ghost" id="shareBtn">分享這套卡牌</button>
+        <button type="submit" class="btn btn-gold" id="submitBtn">送交分會秘書</button>
       </div>
       <div class="success" id="success" role="status" tabindex="-1">
         <h3>已送出，你的訪談書在路上了</h3>
@@ -746,11 +359,11 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
         <ol>
           <li>留意你填的電話與 Email，秘書會約時間跟你確認訪談內容。</li>
           <li>先用上面的按鈕把訪談書存成 PDF，自己留一份。</li>
-          <li>跟推薦人說一聲，你已經完成五關試煉了。</li>
+          <li>跟推薦人說一聲，你已經讀完所有卡牌了。</li>
         </ol>
       </div>
-      <p><button type="button" class="reset" id="resetBtn">清除我的資料，重新開始</button></p>
     </div>
+    <p><button type="button" class="reset" id="resetBtn">清除我填的資料，重新開始</button></p>
   </div>
 </section>
 </form>
@@ -764,7 +377,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
       <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 <b>榮樹下</b></a>
       <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener"><b>顧問師天團・人才軍火庫</b></a>
     </div>
-    <div class="copy">說故事就能完成入會訪談・大樹教練訪談經驗模型</div>
+    <div class="copy">說完故事就完成入會訪談・大樹教練訪談經驗模型</div>
   </div>
 </footer>
 
@@ -774,283 +387,296 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
 <script>
 (function(){
   "use strict";
-  var KEY = "bni-story-interview-v1";
+  var KEY = "bni-story-interview-v2";
   var form = document.getElementById("mainForm");
-  var state = { solved:{}, firstTry:{}, done:{}, tried:{} };
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var DECK = null, ORDER = [];
 
-  /* ---------- marble board ---------- */
-  var mb = document.getElementById("marbles");
-  for (var i=0;i<168;i++){ var d=document.createElement("i"); // Thursday = day 4 (index 3), 07:00 and 08:00
-    if (i===3*24+7 || i===3*24+8) d.className="thu"; mb.appendChild(d); }
+  /* 一年目標 7 種（卡 2：從 A 點到 B 點） */
+  var GOALS = [
+    {id:"revenue", label:"增加營業額", target:"一年想多增加多少營業額？", now:"沒有 BNI 的情況下，現在一年營業額大約多少？", unit:"萬元", presets:[100,300,1000], mode:"add"},
+    {id:"customers", label:"增加顧客數", target:"想多增加幾位顧客？", now:"現在大約有幾位顧客？", unit:"位", presets:[20,50,100], mode:"add"},
+    {id:"stores", label:"展店", target:"想多開幾家店？", now:"現在有幾家店？", unit:"家", presets:[1,2,3], mode:"add"},
+    {id:"team", label:"壯大團隊", target:"希望團隊變成幾個人？", now:"現在團隊有幾個人？", unit:"人", presets:[8,20], mode:"to"},
+    {id:"partners", label:"找合作廠商", target:"想多找幾家合作廠商？", now:"現在合作的廠商有幾家？", unit:"家", presets:[5,10], mode:"add"},
+    {id:"highticket", label:"組高客單團隊", target:"目標是什麼樣子？", now:"現在是什麼樣子？", unit:"", tph:"例如：平均客單價 20 萬，每月接 1～2 案", nph:"例如：平均客單價 5 萬，每月 3 案", mode:"text"},
+    {id:"brand", label:"知名度／市占率／獲利度", target:"想提升到什麼程度？", now:"現在大概在哪裡？", unit:"", tph:"例如：成為台南前三大品牌攝影", nph:"例如：大多是熟客介紹，網路上幾乎搜不到", mode:"text"}
+  ];
+  var SOURCES = [["q5_net","網路"],["q5_ref","轉介紹"],["q5_cold","陌生開發"],["q5_other","其他"]];
+
+  function $(s,root){ return (root||document).querySelector(s); }
+  function $$(s,root){ return Array.prototype.slice.call((root||document).querySelectorAll(s)); }
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(function(){t.classList.remove("show");},2600); }
 
   /* ---------- menu ---------- */
-  var menuBtn=document.getElementById("menuBtn"), drop=document.getElementById("drop");
+  var menuBtn=$("#menuBtn"), drop=$("#drop");
   menuBtn.addEventListener("click",function(){ var o=drop.classList.toggle("open"); menuBtn.setAttribute("aria-expanded",o); });
   drop.addEventListener("click",function(e){ if(e.target.closest("a")){ drop.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }});
   document.addEventListener("keydown",function(e){ if(e.key==="Escape"){ drop.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }});
 
-  function toast(msg){ var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toast._t); toast._t=setTimeout(function(){t.classList.remove("show");},2400); }
-
-  /* ---------- choices ---------- */
-  function stageEl(n){ return document.getElementById("stage-"+n); }
-  function solve(n, animate){
-    var s=stageEl(n);
-    s.querySelectorAll(".card").forEach(function(c){
-      c.disabled=true;
-      if(c.dataset.correct==="1") c.classList.add("right");
-      else if(state.tried[n]) c.classList.add("wrong");
-    });
-    s.querySelector(".hint").hidden = !state.tried[n];
-    s.querySelector(".reveal").classList.add("open");
-    state.solved[n]=true;
-    form.elements["s"+n+"_first_try"].value = state.firstTry[n] ? "是" : "否";
-    if(animate) burst(12);
+  /* ---------- render ---------- */
+  function fieldHTML(f){
+    var req=f.required?' data-req="1"':"";
+    var no=f.no?'<span class="no">'+(/^\d+$/.test(f.no)?"第 "+f.no+" 題":esc(f.no))+'</span>':"";
+    var help=f.help?'<span class="help">'+esc(f.help)+'</span>':"";
+    if(f.type==="radio"){
+      return '<div class="field" data-key="'+f.key+'"'+req+'><span class="lab">'+no+esc(f.label)+'</span><div class="radios">'+
+        f.options.map(function(o){ return '<label class="pill"><input type="radio" name="'+f.key+'" value="'+esc(o)+'">'+esc(o)+'</label>'; }).join("")+
+        '</div>'+help+'<span class="err">請選一個。</span></div>';
+    }
+    var attrs=' id="f_'+f.key+'" name="'+f.key+'" placeholder="'+esc(f.placeholder||"")+'"'+(f.autocomplete?' autocomplete="'+f.autocomplete+'"':"");
+    var input=f.type==="textarea"?'<textarea'+attrs+' maxlength="400"></textarea>':'<input type="'+(f.type||"text")+'"'+attrs+' maxlength="120"'+(f.type==="tel"?' inputmode="tel"':"")+'>';
+    return '<div class="field" data-key="'+f.key+'"'+req+'><label class="lab" for="f_'+f.key+'">'+no+esc(f.label)+'</label>'+input+help+'<span class="err">'+(f.type==="email"?"請填正確的 Email。":f.type==="tel"?"請填正確的電話，例如 0912-345-678。":"這一題請寫一下。")+'</span></div>';
   }
-  document.querySelectorAll(".stage").forEach(function(s){
-    var n=+s.dataset.stage;
-    s.querySelectorAll(".card").forEach(function(c){
-      c.addEventListener("click",function(){
-        if(state.solved[n]) return;
-        if(c.dataset.correct==="1"){
-          if(state.firstTry[n]===undefined) state.firstTry[n]=true;
-          solve(n,true); save();
-          setTimeout(function(){ var f=s.querySelector(".coach"); if(f) f.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}); },320);
-        } else {
-          state.firstTry[n]=false; state.tried[n]=true;
-          c.classList.add("wrong"); c.disabled=true;
-          if(!reduce){ c.classList.remove("shake"); void c.offsetWidth; c.classList.add("shake"); }
-          if(navigator.vibrate) navigator.vibrate(120);
-          var h=s.querySelector(".hint"); h.hidden=false;
-          save();
-        }
-      });
+  function atobHTML(){
+    var h='<fieldset><legend>B 點：你想去哪裡？</legend><div class="field" data-key="q8_goal" data-req="1"><span class="lab"><span class="no">第 8 題</span>你希望透過 BNI，一年創造什麼結果？（可複選）</span><div class="goals">'+
+      GOALS.map(function(g){ return '<label class="check"><input type="checkbox" name="q8_goal" value="'+g.id+'"><span>'+esc(g.label)+'</span></label>'; }).join("")+
+      '</div><span class="err">至少選一個目標。</span></div><div id="goalDetails"></div></fieldset>';
+    h+='<fieldset><legend>你現在的成果，是怎麼來的？</legend>'+
+      '<div class="field" data-key="q5_src" data-req="1"><span class="lab"><span class="no">第 5 題</span>客戶從哪裡來？各佔多少百分比</span><div class="pct-row">'+
+      SOURCES.map(function(s){ return '<label>'+s[1]+'<input type="number" min="0" max="100" inputmode="numeric" name="'+s[0]+'" placeholder="%"></label>'; }).join("")+
+      '</div><div class="pct-sum" id="pctSum">加起來 0%</div><span class="err">請填一下各管道的百分比。</span></div>'+
+      fieldHTML({no:"5",key:"q5_identity",label:"你的客戶大多是什麼身分？關係最密切的五種行業是？",type:"textarea",required:true,placeholder:"例如：大多是餐飲店老闆、診所院長；最常合作的是設計、印刷、廣告、裝潢、會計"})+
+      fieldHTML({no:"5",key:"q5_ideal",label:"你理想的客戶是什麼樣貌？",type:"textarea",required:true,placeholder:"例如：剛開第二家店、準備做品牌的餐飲老闆"})+
+      '</fieldset>';
+    return h;
+  }
+  function goalDetailHTML(g){
+    var num=g.mode!=="text";
+    var t=num?'<input type="number" min="0" inputmode="numeric" name="g_'+g.id+'_target" placeholder="數字">':'<input type="text" name="g_'+g.id+'_target" maxlength="80" placeholder="'+esc(g.tph)+'">';
+    var n=num?'<input type="number" min="0" inputmode="numeric" name="g_'+g.id+'_now" placeholder="數字">':'<input type="text" name="g_'+g.id+'_now" maxlength="80" placeholder="'+esc(g.nph)+'">';
+    var pre=g.presets?'<div class="presets">'+g.presets.map(function(p){ return '<button type="button" data-fill="g_'+g.id+'_target" data-v="'+p+'">'+(g.mode==="add"?"＋":"")+p.toLocaleString()+" "+g.unit+'</button>'; }).join("")+'</div>':"";
+    return '<div class="goal-detail" data-goal="'+g.id+'"><h4>'+esc(g.label)+'</h4>'+
+      '<div class="row2"><div class="field"><span class="lab">B 點｜'+esc(g.target)+(g.unit?'（'+g.unit+'）':"")+'</span>'+pre+t+'</div>'+
+      '<div class="field"><span class="lab">A 點｜'+esc(g.now)+(g.unit?'（'+g.unit+'）':"")+'</span>'+n+'</div></div>'+
+      (num?'<div class="road" aria-live="polite"><div class="track"><div class="fill"></div><span class="pin a">A</span><span class="pin b">B</span></div><div class="say"></div></div>':"")+
+      '</div>';
+  }
+
+  function render(){
+    var host=$("#cards"), grid=$("#deckGrid"), html="", deck="", menu="";
+    ORDER.forEach(function(id,i){
+      var c=DECK.cards[id]; if(!c) return;
+      var n=c.optional?"選配":String(i+1).padStart(2,"0");
+      var img=c.image||("images/"+id+".webp");
+      deck+='<li><a href="#card-'+id+'" data-card="'+id+'"><span class="n">'+n+'</span><span class="t">'+esc(c.title)+'</span><span class="m">'+esc(c.metaphor)+'</span></a></li>';
+      menu+='<a href="#card-'+id+'" data-card="'+id+'"><span>'+n+'</span>'+esc(c.title)+'</a>';
+      html+='<section class="cardsec" id="card-'+id+'" data-card="'+id+'"><div class="wrap">'+
+        '<div class="card-head"><div class="numeral" aria-hidden="true">'+(c.optional?"＋":String(i+1).padStart(2,"0"))+'</div><div><div class="kicker">'+(c.optional?"選配卡":"第 "+(i+1)+" 張卡")+'｜'+esc(c.metaphor)+'</div><h2>'+esc(c.title)+(c.optional?'<span class="optional-tag">加分</span>':"")+'</h2></div></div>'+
+        '<div class="card-body"><figure class="card-fig"><img src="'+img+'" width="1000" height="750" loading="lazy" alt="'+esc(c.imageAlt||c.title)+'"></figure><div>';
+      html+='<div class="voice" hidden><b>🎧 大樹教練說給你聽</b><audio controls preload="metadata" src="audio/'+id+'.m4a"></audio></div>';
+      if(c.special==="marbles"){
+        html+='<div class="board"><div class="grid" data-marbles></div><p>一週 <b>168</b> 個小時，只有亮起的那 <b>2</b> 格是分會開會的時間。</p></div>';
+      }
+      html+='<div class="story">'+c.story.map(function(p){ return "<p>"+esc(p)+"</p>"; }).join("")+'</div>';
+      if(c.special==="marbles") html+='<div class="cards-row" aria-label="三張黃牌、一張紅牌"><i></i><i></i><i></i><i class="red"></i><span>6 個月：3 張黃牌額度，第 4 次紅牌退場</span></div>';
+      if(c.quotes&&c.quotes.length) html+='<ul class="quotes">'+c.quotes.map(function(q){ return "<li>"+esc(q)+"</li>"; }).join("")+'</ul>';
+      if(c.choices){
+        html+='<p class="ask">'+esc(c.choices.ask)+'</p><div class="choices" role="group">'+
+          c.choices.options.map(function(o,k){ return '<button type="button" class="opt" aria-pressed="false" data-k="'+k+'"><span class="pip">'+"AB"[k]+'</span><span class="lb">'+esc(o.label)+'</span><span class="tx">'+esc(o.text)+'</span></button>'; }).join("")+
+          '</div>'+c.choices.options.map(function(o,k){ return '<div class="coach" data-k="'+k+'" hidden><div class="who">大樹教練怎麼看｜你選了 '+"AB"[k]+'</div><p>'+esc(o.coach)+'</p></div>'; }).join("")+
+          '<p class="again">兩張都可以點，想換就換。</p>';
+      }
+      if(c.special==="atob") html+=atobHTML();
+      if(c.fields&&c.fields.length) html+='<fieldset><legend>寫下你的答案</legend>'+c.fields.map(fieldHTML).join("")+'</fieldset>';
+      html+='</div></div></div></section>';
     });
+    host.innerHTML=html; grid.innerHTML=deck;
+    drop.innerHTML=menu+'<a class="drop-cta" href="#report">我的入會訪談書 →</a>';
+    $("#chipCards").innerHTML="<b>"+ORDER.length+"</b> 張故事卡牌";
+
+    /* 插圖還沒做的卡：先問伺服器有沒有這張圖，沒有就改成單欄（不等 lazy 載入才發現） */
+    $$(".card-fig img").forEach(function(im){
+      function drop(){ var fig=im.closest("figure"); if(!fig) return; var b=fig.closest(".card-body"); fig.remove(); b.classList.add("solo"); }
+      im.addEventListener("error",drop);
+      fetch(im.getAttribute("src"),{method:"HEAD"}).then(function(r){ if(!r.ok) drop(); }).catch(function(){});
+    });
+    $$(".voice audio").forEach(function(a){ a.addEventListener("loadedmetadata",function(){ a.parentNode.hidden=false; }); });
+    $$("[data-marbles]").forEach(function(mb){ for(var i=0;i<168;i++){ var d=document.createElement("i"); if(i===3*24+7||i===3*24+8) d.className="thu"; mb.appendChild(d);} });
+    var gd=$("#goalDetails"); if(gd) gd.innerHTML=GOALS.map(goalDetailHTML).join("");
+  }
+
+  /* ---------- A/B：可一直重選，不鎖定、不記住 ---------- */
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".opt"); if(!b) return;
+    var sec=b.closest(".cardsec"), k=b.getAttribute("data-k");
+    $$(".opt",sec).forEach(function(o){ o.setAttribute("aria-pressed",o===b?"true":"false"); });
+    $$(".coach",sec).forEach(function(c){ c.hidden=c.getAttribute("data-k")!==k; });
+  });
+  document.addEventListener("click",function(e){
+    var p=e.target.closest("[data-fill]"); if(!p) return;
+    var inp=form.elements[p.getAttribute("data-fill")]; inp.value=p.getAttribute("data-v"); inp.dispatchEvent(new Event("input",{bubbles:true}));
   });
 
-  /* ---------- validation ---------- */
-  var phoneRe=/^(09\d{2}-?\d{3}-?\d{3}|0\d{1,2}-?\d{6,8}(#\d+)?|\+886-?9\d{2}-?\d{3}-?\d{3})$/;
-  var mailRe=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  function fieldOk(el){
-    var v=(el.value||"").trim();
-    if(el.required && !v) return false;
-    if(el.type==="tel" && !phoneRe.test(v.replace(/\s/g,""))) return false;
-    if(el.type==="email" && !mailRe.test(v)) return false;
+  /* ---------- A→B 路程 ---------- */
+  function num(v){ var n=parseFloat(String(v).replace(/,/g,"")); return isFinite(n)?n:null; }
+  function fmt(n){ return Math.round(n).toLocaleString(); }
+  function paintGoals(){
+    var on=$$('input[name="q8_goal"]:checked').map(function(i){ return i.value; });
+    GOALS.forEach(function(g){
+      var box=$('.goal-detail[data-goal="'+g.id+'"]'); if(!box) return;
+      box.hidden=on.indexOf(g.id)<0; box.style.display=box.hidden?"none":"";
+      if(g.mode==="text") return;
+      var t=num(form.elements["g_"+g.id+"_target"].value), n=num(form.elements["g_"+g.id+"_now"].value);
+      var road=$(".road",box), say=$(".say",road), pinA=$(".pin.a",road), fill=$(".fill",road);
+      if(t===null||n===null){ pinA.style.left="0%"; fill.style.width="0%"; say.innerHTML="先填 B 點和 A 點，導航才算得出路程。"; return; }
+      var B=g.mode==="add"?n+t:t, ratio=B>0?Math.max(0,Math.min(1,n/B)):0, gap=Math.max(0,B-n);
+      pinA.style.left=(ratio*100)+"%"; fill.style.width=(ratio*100)+"%";
+      say.innerHTML="A 點：現在 <b>"+fmt(n)+" "+g.unit+"</b> → B 點：目標 <b>"+fmt(B)+" "+g.unit+"</b>。"+(gap>0?"還有 <b>"+fmt(gap)+" "+g.unit+"</b> 的路要走，這就是我們要一起搭的橋。":"你已經在目的地了！可以把目標再設大一點。");
+    });
+    var sum=0, any=false; SOURCES.forEach(function(s){ var v=num(form.elements[s[0]]&&form.elements[s[0]].value); if(v!==null){ sum+=v; any=true; } });
+    var ps=$("#pctSum"); if(ps){ ps.textContent="加起來 "+fmt(sum)+"%"+(any&&sum!==100?"（建議剛好 100%）":""); ps.classList.toggle("off",any&&sum!==100); }
+  }
+
+  /* ---------- 檢查與進度 ---------- */
+  function val(name){
+    var el=form.elements[name]; if(!el) return "";
+    if(el instanceof RadioNodeList){ var a=[]; Array.prototype.forEach.call(el,function(x){ if(x.checked) a.push(x.value); }); if(a.length) return el[0].type==="checkbox"?a:a[0]; return el.length&&el[0].type==="checkbox"?[]:""; }
+    if(el.type==="checkbox") return el.checked?[el.value]:[];
+    return String(el.value||"").trim();
+  }
+  function fieldOk(w){
+    var k=w.getAttribute("data-key");
+    if(k==="q5_src") return SOURCES.some(function(s){ return num(form.elements[s[0]].value)!==null; });
+    var v=val(k);
+    if(Array.isArray(v)) return v.length>0;
+    if(!v) return false;
+    var el=form.elements[k];
+    if(el&&el.type==="email") return /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v);
+    if(el&&el.type==="tel") return /^[0-9+()\-\s#]{8,}$/.test(v);
     return true;
   }
-  function checkField(wrap){
-    var ok=true;
-    var boxes=wrap.querySelectorAll("input[type=checkbox]");
-    if(wrap.dataset.group){ ok=Array.prototype.some.call(boxes,function(b){return b.checked;}); }
-    else { var el=wrap.querySelector("input,select,textarea"); if(el) ok=fieldOk(el); }
-    wrap.classList.toggle("invalid",!ok);
-    var ctl=wrap.querySelector("input,select,textarea"); if(ctl) ctl.setAttribute("aria-invalid",!ok);
-    return ok;
-  }
-  function checkStage(n){
-    var s=stageEl(n), ok=true, first=null;
-    s.querySelectorAll("fieldset .field").forEach(function(w){ if(!checkField(w)){ ok=false; if(!first) first=w; } });
-    s.querySelector(".form-alert").classList.toggle("show",!ok);
-    if(first){ var c=first.querySelector("input,select,textarea"); first.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}); if(c) setTimeout(function(){c.focus({preventScroll:true});},300); }
-    return ok;
-  }
-  // live re-check once a field has been flagged (blur-then-input)
-  form.addEventListener("input",function(e){ var w=e.target.closest(".field"); if(w && w.classList.contains("invalid")) checkField(w); save(); });
-  form.addEventListener("change",function(e){ var w=e.target.closest(".field"); if(w && w.classList.contains("invalid")) checkField(w); save(); });
-  form.addEventListener("focusout",function(e){ var w=e.target.closest && e.target.closest(".field"); if(w && !w.dataset.group && (e.target.value||"").trim()) checkField(w); });
-
-  document.querySelectorAll(".next").forEach(function(b){
-    b.addEventListener("click",function(){
-      var s=b.closest(".stage"), n=+s.dataset.stage;
-      if(!checkStage(n)) return;
-      state.done[n]=true; s.classList.add("is-done"); save(); paint();
-      if(b.dataset.next==="report"){
-        if(allDone()){ buildReport(); burst(140); document.getElementById("report").scrollIntoView({behavior:reduce?"auto":"smooth"}); }
-        else { paint(); document.getElementById("report").scrollIntoView({behavior:reduce?"auto":"smooth"}); }
-      } else {
-        burst(30);
-        stageEl(b.dataset.next).scrollIntoView({behavior:reduce?"auto":"smooth"});
-      }
-    });
-  });
-
-  function allDone(){ for(var i=1;i<=5;i++) if(!state.done[i]) return false; return true; }
-
-  /* ---------- progress ---------- */
-  var names={1:"定位迷霧",2:"跨越鴻溝",3:"時間試煉",4:"盟友盛宴",5:"黃金席位"};
+  function reqFields(){ return $$(".field[data-req]"); }
   function paint(){
-    var cur=null;
-    for(var i=1;i<=5;i++){
-      var dot=document.querySelector('[data-dot="'+i+'"]'), seg=document.querySelector('[data-seg="'+i+'"]');
-      dot.classList.toggle("done",!!state.done[i]);
-      seg.classList.toggle("lit",!!state.done[i]);
-      dot.classList.remove("now");
-      if(!state.done[i] && cur===null) cur=i;
-      document.querySelector('[data-m="'+i+'"]').classList.toggle("done",!!state.done[i]);
-      dot.setAttribute("aria-label","第"+"一二三四五"[i-1]+"關 "+names[i]+(state.done[i]?"（已完成）":""));
-    }
-    if(cur) document.querySelector('[data-dot="'+cur+'"]').classList.add("now");
-    document.getElementById("endB").classList.toggle("lit",allDone());
-    var list=document.getElementById("lockedList"); list.innerHTML="";
-    var left=0;
-    for(var j=1;j<=5;j++){ if(!state.done[j]) left++;
-      var li=document.createElement("li"); li.className=state.done[j]?"done":""; li.innerHTML='<a href="#stage-'+j+'">'+(state.done[j]?"✓ ":"")+"第 "+j+" 關 "+names[j]+"</a>"; list.appendChild(li); }
-    var go=document.getElementById("lockedGo");
-    if(left===5){ document.getElementById("lockedMsg").textContent="完成五關之後，這裡會自動生成你的商業戰鬥力雷達圖、專科旗手證書，以及完整的 25 題入會訪談表。"; go.textContent="從第一關開始"; go.href="#stage-1"; }
-    else if(left>0){ document.getElementById("lockedMsg").textContent="還差 "+left+" 關，就能生成你的入會訪談書。"; go.textContent="前往第 "+cur+" 關"; go.href="#stage-"+cur; }
-    var start=document.getElementById("startBtn");
-    if(left>0 && left<5){ start.textContent="繼續第 "+cur+" 關 →"; start.href="#stage-"+cur; }
-    else if(left===0){ start.textContent="看我的入會訪談書 →"; start.href="#report"; }
+    var all=reqFields(), ok=all.filter(fieldOk).length, pct=all.length?Math.round(ok/all.length*100):0;
+    $("#progBar").style.width=pct+"%"; $("#progPct").textContent=pct+"%";
+    $$(".cardsec").forEach(function(sec){
+      var rq=$$(".field[data-req]",sec), done=rq.length>0&&rq.every(fieldOk);
+      sec.classList.toggle("is-done",done);
+      $$('a[data-card="'+sec.getAttribute("data-card")+'"]').forEach(function(a){ a.classList.toggle("done",done); });
+    });
+    paintGoals();
   }
+  form.addEventListener("input",function(e){ var w=e.target.closest(".field"); if(w&&w.classList.contains("invalid")&&fieldOk(w)) w.classList.remove("invalid"); paint(); save(); });
+  form.addEventListener("change",function(e){ var w=e.target.closest(".field"); if(w&&w.classList.contains("invalid")&&fieldOk(w)) w.classList.remove("invalid"); paint(); save(); });
 
-  /* ---------- report ---------- */
-  function val(name){
-    var els=form.querySelectorAll('[name="'+name+'"]');
-    if(!els.length) return "";
-    if(els[0].type==="checkbox"){ return Array.prototype.filter.call(els,function(e){return e.checked;}).map(function(e){return e.value;}).join("、"); }
-    return (els[0].value||"").trim();
+  /* ---------- 訪談書（照正式表單順序） ---------- */
+  function goalText(){
+    var on=val("q8_goal"); if(!on.length) return "";
+    return GOALS.filter(function(g){ return on.indexOf(g.id)>=0; }).map(function(g){
+      var t=val("g_"+g.id+"_target"), n=val("g_"+g.id+"_now");
+      if(g.mode==="text") return g.label+"：目標 "+(t||"（未填）")+"；現在 "+(n||"（未填）");
+      var tn=num(t), nn=num(n), B=(tn!==null&&nn!==null&&g.mode==="add")?nn+tn:tn;
+      return g.label+"："+(g.mode==="add"?"想多 "+(t||"？")+" "+g.unit:"目標 "+(t||"？")+" "+g.unit)+"；現在 "+(n||"？")+" "+g.unit+(B!==null&&nn!==null?"（A "+fmt(nn)+" → B "+fmt(B)+"）":"");
+    }).join("\n");
   }
-  var Q=[
-    ["第一關｜定位迷霧"],
-    [3,"專業類別（專科標籤）","q3_specialty"],
-    [4,"從業年資與具體資歷數據","q4_credentials"],
-    [5,"主要產品或服務","q5_products"],
-    [6,"獨特賣點與核心理念","q6_usp"],
-    ["第二關｜跨越鴻溝"],
-    [7,"客戶來源結構（緣故與陌生開發比例）","q7_client_source"],
-    [8,"團隊規模","q8_team_size"],
-    [9,"理想客戶樣貌","q9_ideal_client"],
-    [10,"一年內透過團隊合作增加的營業額或案量","q10_annual_goal"],
-    [11,"最容易組成產業鏈的 3 個上下游行業","q11_power_team"],
-    [12,"最想被引薦認識的對象","q12_dream_referral"],
-    [13,"目前最想破解的瓶頸","q13_bottleneck"],
-    ["第三關｜時間試煉"],
-    [18,"會員承諾認知","q18_core_commitments"],
-    [19,"滾動六個月缺席不超過 3 次","q19_attendance"],
-    [20,"無法出席時安排合格代理人","q20_substitute"],
-    [21,"參與每週學習與 MSP 培訓","q21_training"],
-    ["第四關｜盟友盛宴"],
-    [14,"可貢獻給夥伴的資源","q14_contribution"],
-    [15,"擔任分會領導角色的意願","q15_leadership"],
-    [16,"希望塑造的分會文化","q16_culture"],
-    [22,"嚴禁增員發展多層次行銷組織","q22_no_mlm"],
-    ["第五關｜黃金席位"],
-    [1,"申請人法定全名","q1_name"],
-    [2,"公司法定全名與職稱","q2_company_title"],
-    [17,"家人支持度","q17_family_support"],
-    [23,"費用標準與席位不退費條款確認","q23_fee_terms"],
-    [24,"聯絡電話與電子郵件",null],
-    [25,"推薦人姓名與數位簽署",null]
-  ];
-  function answer(row){
-    if(row[0]===24) return val("q24_phone")+"／"+val("q24_email");
-    if(row[0]===25) return val("q25_referrer")+(val("q25_signature")?"（已數位簽署）":"（未簽署）");
-    return val(row[2]) || "—";
+  function srcText(){
+    var p=SOURCES.map(function(s){ var v=val(s[0]); return v?s[1]+" "+v+"%":""; }).filter(Boolean).join("、");
+    var out=[]; if(p) out.push("客戶來源："+p);
+    if(val("q5_identity")) out.push("客戶身分／密切行業："+val("q5_identity"));
+    if(val("q5_ideal")) out.push("理想客戶："+val("q5_ideal"));
+    return out.join("\n");
   }
-  function sorted(){ // numeric order 1..25 for the plain-text record
-    return Q.filter(function(r){return typeof r[0]==="number";}).slice().sort(function(a,b){return a[0]-b[0];});
-  }
-  function fill(names,targets){ // completeness 0..1
-    var t=0; names.forEach(function(n,i){ t+=Math.min(1,val(n).length/targets[i]); }); return t/names.length;
-  }
-  function scores(){
-    var ft=function(n){return state.firstTry[n]?1:0;};
-    var focus=60+ft(1)*20+Math.round(fill(["q3_specialty","q4_credentials","q6_usp"],[8,10,18])*20);
-    var disc=60+ft(3)*20+(["q18_core_commitments","q19_attendance","q20_substitute","q21_training"].every(function(n){return val(n);})?20:0);
-    var team=60+ft(2)*10+ft(4)*10+Math.round(fill(["q11_power_team","q12_dream_referral","q14_contribution"],[8,8,16])*20);
-    var mat=60+ft(5)*20+Math.round(fill(["q4_credentials","q10_annual_goal","q9_ideal_client"],[10,8,10])*20);
+  function rows(){
+    var v=function(k){ return val(k); };
     return [
-      {k:"專業聚焦度",v:focus,why:"第一關的選擇，加上專科標籤與賣點寫得多具體"},
-      {k:"時間紀律值",v:disc,why:"第三關的選擇，加上四項紀律承諾"},
-      {k:"團隊合作性",v:team,why:"第二、四關的選擇，加上產業鏈與可貢獻資源"},
-      {k:"商業成熟度",v:mat,why:"第五關的選擇，加上資歷數據與年度目標"}
+      {grp:"基本資料"},
+      {n:"",q:"推薦人",a:v("b_referrer"),go:"b_referrer"},
+      {n:"",q:"申請人姓名",a:v("b_name"),go:"b_name"},
+      {n:"",q:"公司名／職稱",a:v("b_company"),go:"b_company"},
+      {n:"",q:"申請行業別",a:v("b_category"),go:"b_category"},
+      {n:"",q:"聯絡電話／Email",a:[v("b_phone"),v("b_email")].filter(Boolean).join("　"),go:"b_phone"},
+      {grp:"訪談 18 題"},
+      {n:"1",q:"從事這個領域有多久？（年資、職位、是否同時經營其他事業、專業證照）",a:v("q1_years"),go:"q1_years"},
+      {n:"2",q:"什麼機緣開始接觸這個領域？",a:v("q2_origin"),go:"q2_origin"},
+      {n:"3",q:"主要產品、服務是什麼？（主力產品服務佔比）",a:v("q3_products"),go:"q3_products"},
+      {n:"4",q:"獨特賣點優勢是什麼？",a:v("q4_usp"),go:"q4_usp"},
+      {n:"5",q:"主要客戶來源和背景？（轉介紹／廣告陌開各佔百分比、關係最密切的五種行業）",a:srcText(),go:"q5_src"},
+      {n:"6",q:"是否有團隊？",a:v("q6_team"),go:"q6_team"},
+      {n:"7",q:"為何要加入 BNI？",a:v("q7_why"),go:"q7_why"},
+      {n:"8",q:"一年後事業希望達成的目標或營業額？",a:goalText(),go:"q8_goal"},
+      {n:"9",q:"希望從 BNI 得到什麼幫助？",a:v("q9_help"),go:"q9_help"},
+      {n:"10",q:"能夠提供什麼資源（人才、人脈、業務）給 BNI 夥伴？",a:v("q10_resources"),go:"q10_resources"},
+      {n:"11",q:"願意在分會中擔任何種角色？",a:v("q11_role"),go:"q11_role"},
+      {n:"12",q:"想要成就什麼樣的分會？",a:v("q12_culture"),go:"q12_culture"},
+      {n:"13",q:"老闆或家人是否瞭解 BNI 並支持？",a:v("q13_family"),go:"q13_family"},
+      {n:"14",q:"是否瞭解成功會員五項關鍵承諾（出席、培訓、一對一、帶來賓、給引薦）？",a:v("q14_five"),go:"q14_five"},
+      {n:"15",q:"是否遵守出席政策（半年缺席超過 3 次即開放專業類別）？",a:v("q15_attendance"),go:"q15_attendance"},
+      {n:"16",q:"無法出席時安排代理人（半年最多 3 次）",a:v("q16_substitute"),go:"q16_substitute"},
+      {n:"17",q:"是否願意積極參加 BNI 系統培訓？",a:[v("q17_training"),v("q17_reason")?"原因："+v("q17_reason"):""].filter(Boolean).join("　"),go:"q17_training"},
+      {n:"18",q:"多層次行銷：可宣傳產品服務，不能增員會員，違者離會",a:v("q18_mlm"),go:"q18_mlm"},
+      {grp:"分會的會費及場地費"},
+      {n:"費1",q:"費用 39,800 元（入會註冊 13,000＋年費 26,800），接受匯款與刷卡",a:v("f1_fee"),go:"f1_fee"},
+      {n:"費2",q:"一旦加入 BNI，將不退還任何費用",a:v("f2_refund"),go:"f2_refund"},
+      {n:"費3",q:"場地費用由全體會員分攤，每月第一週例會繳交",a:v("f3_venue"),go:"f3_venue"}
     ];
   }
-  var lastSc=null;
-  function radar(sc){
-    lastSc=sc;
-    var svg=document.getElementById("radar"), cx=260, cy=230, h="";
-    var scale=(svg.getBoundingClientRect().width||520)/520;
-    var fs=Math.max(22,Math.ceil(23/scale)), compact=true, R=fs>27?100:130;
-    var ang=function(i){return -Math.PI/2+i*Math.PI/2;};
-    for(var g=1;g<=4;g++){ var r=R*g/4, pts=[]; for(var i=0;i<4;i++) pts.push((cx+r*Math.cos(ang(i)))+","+(cy+r*Math.sin(ang(i))));
-      h+='<polygon points="'+pts.join(" ")+'" fill="none" stroke="#2a303b" stroke-width="1.5"/>'; }
-    for(var a=0;a<4;a++) h+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+R*Math.cos(ang(a)))+'" y2="'+(cy+R*Math.sin(ang(a)))+'" stroke="#2a303b" stroke-width="1.5"/>';
-    var p=sc.map(function(s,i){ var r=R*s.v/100; return (cx+r*Math.cos(ang(i))).toFixed(1)+","+(cy+r*Math.sin(ang(i))).toFixed(1); });
-    h+='<polygon points="'+p.join(" ")+'" fill="rgba(224,168,58,.28)" stroke="#f4c968" stroke-width="3" stroke-linejoin="round"/>';
-    p.forEach(function(q){ var xy=q.split(","); h+='<circle cx="'+xy[0]+'" cy="'+xy[1]+'" r="6" fill="#f4c968"/>'; });
-    var side=compact? R+fs*2.6+6 : R+14;
-    var lab=compact
-      ? [[cx,cy-R-fs*1.6,"middle"],[cx+side,cy-fs*.3,"middle"],[cx,cy+R+fs*1.2,"middle"],[cx-side,cy-fs*.3,"middle"]]
-      : [[cx,cy-R-46,"middle"],[cx+side,cy-6,"start"],[cx,cy+R+34,"middle"],[cx-side,cy-6,"end"]];
-    sc.forEach(function(s,i){
-      h+='<text x="'+lab[i][0]+'" y="'+lab[i][1]+'" text-anchor="'+lab[i][2]+'" fill="#ece7dc" font-size="'+fs+'" font-weight="700" font-family="Noto Sans TC, sans-serif">'+s.k+
-        '<tspan x="'+lab[i][0]+'" dy="'+(fs*1.15)+'" fill="#f4c968">'+s.v+'</tspan></text>'; });
-    svg.innerHTML=h;
-  }
-  addEventListener("resize",function(){ if(lastSc && !document.getElementById("reportOut").hidden) radar(lastSc); });
-  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function today(){ var d=new Date(); return d.getFullYear()+"/"+(d.getMonth()+1)+"/"+d.getDate(); }
   function plainText(){
-    var lines=["《BNI 入會審查訪談表》","申請人："+val("q1_name")+"　推薦人："+val("q25_referrer"),"填寫日期："+today(),""];
-    sorted().forEach(function(r){ lines.push(r[0]+". "+r[1]+"："+answer(r)); });
-    lines.push("","商業戰鬥力："+scores().map(function(s){return s.k+" "+s.v;}).join("／"));
-    lines.push("（由「說故事就能完成入會訪談」互動網頁產生）");
-    return lines.join("\n");
+    var out=["BNI 入會訪談表（"+today()+"）",""];
+    rows().forEach(function(r){ if(r.grp){ out.push("【"+r.grp+"】"); return; } out.push((r.n?r.n+". ":"")+r.q); out.push("→ "+(r.a||"（未填）")); });
+    return out.join("\n");
   }
-  function today(){ var d=new Date(); return d.getFullYear()+"/"+(d.getMonth()+1)+"/"+d.getDate()+"（"+"日一二三四五六"[d.getDay()]+"）"; }
   function buildReport(){
-    var sc=scores();
-    document.getElementById("certName").textContent=val("q1_name")||"—";
-    document.getElementById("certTag").textContent=val("q3_specialty")||"—";
-    document.getElementById("certDate").textContent="完成五關試煉・"+today();
-    radar(sc);
-    document.getElementById("tiles").innerHTML=sc.map(function(s){return '<div class="tile"><div class="k">'+s.k+'</div><div class="v">'+s.v+'<small> / 100</small></div><div class="why">'+s.why+'</div></div>';}).join("");
-    document.getElementById("sheetMeta").textContent="申請人 "+(val("q1_name")||"—")+"・推薦人 "+(val("q25_referrer")||"—")+"・"+today()+"・共 25 題";
-    var body="";
-    Q.forEach(function(r){
-      if(typeof r[0]!=="number"){ body+='<tr class="grp"><td colspan="3">'+esc(r[0])+'</td></tr>'; return; }
-      body+='<tr><th>第 '+r[0]+' 題</th><td class="q">'+esc(r[1])+'</td><td class="a">'+esc(answer(r))+'</td></tr>';
-    });
-    document.getElementById("sheetBody").innerHTML=body;
-    ["focus","discipline","teamwork","maturity"].forEach(function(k,i){ form.elements["score_"+k].value=sc[i].v; });
-    form.elements["interview_text"].value=plainText();
-    document.getElementById("locked").style.display="none";
-    document.getElementById("reportOut").hidden=false;
+    var body=rows().map(function(r){
+      if(r.grp) return '<tr class="grp"><td colspan="3">'+esc(r.grp)+'</td></tr>';
+      return '<tr><th>'+esc(r.n)+'</th><td class="q">'+esc(r.q)+'</td><td class="a'+(r.a?"":" empty")+'">'+esc(r.a||"（未填）")+'</td></tr>';
+    }).join("");
+    $("#sheetBody").innerHTML=body;
+    $("#sheetMeta").textContent="申請人："+(val("b_name")||"—")+"　推薦人："+(val("b_referrer")||"—")+"　填寫日期："+today();
+    form.elements.interview_text.value=plainText();
+    $("#reportOut").hidden=false;
   }
+  function missing(){
+    var miss=reqFields().filter(function(w){ return !fieldOk(w); });
+    $$(".field.invalid").forEach(function(w){ w.classList.remove("invalid"); });
+    miss.forEach(function(w){ w.classList.add("invalid"); });
+    var seen={}, items=[];
+    miss.forEach(function(w){ var sec=w.closest(".cardsec"), id=sec.getAttribute("data-card"); if(seen[id]) return; seen[id]=1; items.push('<li><a href="#card-'+id+'">'+esc(DECK.cards[id].title)+'</a></li>'); });
+    $("#missingList").innerHTML=items.join(""); $("#missing").hidden=!miss.length;
+    return miss.length;
+  }
+  $("#buildBtn").addEventListener("click",function(){
+    var m=missing(); buildReport();
+    if(m) toast("訪談書已產生，還有 "+m+" 題沒填，標紅字的地方補一下就好");
+    else { toast("訪談書完成了！"); burst(80); }
+    $("#reportOut").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+  });
 
   /* ---------- actions ---------- */
   function copy(text){
     if(navigator.clipboard && window.isSecureContext){ return navigator.clipboard.writeText(text); }
     return new Promise(function(res,rej){ var t=document.createElement("textarea"); t.value=text; t.style.position="fixed"; t.style.opacity="0"; document.body.appendChild(t); t.select(); try{ document.execCommand("copy")?res():rej(); }catch(e){rej(e);} t.remove(); });
   }
-  document.getElementById("copyBtn").addEventListener("click",function(){ copy(plainText()).then(function(){toast("已複製完整訪談記錄，可以直接貼給分會秘書");},function(){toast("複製失敗，請改用列印／存為 PDF");}); });
-  document.getElementById("printBtn").addEventListener("click",function(){ window.print(); });
-  document.getElementById("shareBtn").addEventListener("click",function(){
-    var data={title:"商務啟航：品牌信任的試金石",text:"我剛用 5 個商業故事完成入會訪談，拿到「專科級商業旗手」證書。你也來試試：",url:location.href.split("#")[0]};
+  $("#copyBtn").addEventListener("click",function(){ copy(plainText()).then(function(){toast("已複製完整訪談記錄，可以直接貼給分會秘書");},function(){toast("複製失敗，請改用列印／存為 PDF");}); });
+  $("#printBtn").addEventListener("click",function(){ buildReport(); window.print(); });
+  $("#shareBtn").addEventListener("click",function(){
+    var data={title:"說完故事，就完成入會訪談",text:"入會訪談不是審查，而是深度了解即將加入團隊的夥伴。用一張張故事卡牌讀懂 BNI 的遊戲規則：",url:location.href.split("#")[0]};
     if(navigator.share){ navigator.share(data).catch(function(){}); }
     else copy(data.text+" "+data.url).then(function(){toast("已複製分享文字與連結");},function(){toast("請直接複製網址分享");});
   });
   form.addEventListener("submit",function(e){
-    if(!allDone()){ e.preventDefault(); toast("請先完成五關"); return; }
-    buildReport();
+    var m=missing(); buildReport();
+    if(m){ e.preventDefault(); toast("還有 "+m+" 題沒填，請先補完再送出"); $("#missing").scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"}); return; }
     e.preventDefault();
-    var s=document.getElementById("success"); s.classList.add("show"); s.focus();
-    document.getElementById("submitBtn").disabled=true; document.getElementById("submitBtn").textContent="已送出";
+    var s=$("#success"); s.classList.add("show"); s.focus();
+    $("#submitBtn").disabled=true; $("#submitBtn").textContent="已送出";
     burst(100);
   });
-  document.getElementById("resetBtn").addEventListener("click",function(){
-    if(!confirm("確定要清除這台裝置上的填寫資料，從頭開始嗎？")) return;
+  $("#resetBtn").addEventListener("click",function(){
+    if(!confirm("確定要清除這台裝置上填寫的資料，從頭開始嗎？")) return;
     try{ localStorage.removeItem(KEY); }catch(e){}
     location.hash=""; location.reload();
   });
 
-  /* ---------- persistence ---------- */
+  /* ---------- 只記住填的字（A/B 選擇不記，重開網頁可以重新展示） ---------- */
   function save(){
-    var data={state:state,f:{}};
+    var data={};
     Array.prototype.forEach.call(form.elements,function(el){
-      if(!el.name || el.type==="hidden" || el.type==="submit" || el.type==="button") return;
-      if(el.type==="checkbox"){ (data.f[el.name]=data.f[el.name]||{})[el.value]=el.checked; }
-      else data.f[el.name]=el.value;
+      if(!el.name||el.type==="hidden"||el.type==="submit"||el.type==="button") return;
+      if(el.type==="checkbox"||el.type==="radio"){ if(el.checked) (data[el.name]=data[el.name]||[]).push(el.value); }
+      else data[el.name]=el.value;
     });
     try{ localStorage.setItem(KEY,JSON.stringify(data)); }catch(e){}
   }
@@ -1058,20 +684,17 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
     var raw; try{ raw=localStorage.getItem(KEY); }catch(e){}
     if(!raw) return;
     try{
-      var data=JSON.parse(raw); state=data.state||state;
-      ["solved","firstTry","done","tried"].forEach(function(k){ state[k]=state[k]||{}; });
+      var data=JSON.parse(raw);
       Array.prototype.forEach.call(form.elements,function(el){
-        if(!el.name || !(el.name in data.f)) return;
-        if(el.type==="checkbox") el.checked=!!(data.f[el.name]||{})[el.value];
-        else if(el.type!=="hidden") el.value=data.f[el.name];
+        if(!el.name||!(el.name in data)) return;
+        if(el.type==="checkbox"||el.type==="radio") el.checked=(data[el.name]||[]).indexOf(el.value)>=0;
+        else if(el.type!=="hidden") el.value=data[el.name];
       });
-      for(var i=1;i<=5;i++){ if(state.solved[i]) solve(i,false); if(state.done[i]) stageEl(i).classList.add("is-done"); }
-      if(allDone()) buildReport();
     }catch(e){}
   }
 
-  /* ---------- confetti (no library) ---------- */
-  var cv=document.getElementById("fx"), cx2=cv.getContext("2d"), parts=[], raf=0;
+  /* ---------- confetti ---------- */
+  var cv=$("#fx"), cx2=cv.getContext("2d"), parts=[], raf=0;
   function size(){ cv.width=innerWidth*devicePixelRatio; cv.height=innerHeight*devicePixelRatio; }
   addEventListener("resize",size); size();
   function burst(n){
@@ -1089,7 +712,12 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
     if(!raf) cx2.clearRect(0,0,cv.width,cv.height);
   }
 
-  load(); paint();
+  /* ---------- 啟動：讀 cards.json（順序＝order） ---------- */
+  fetch("cards.json?v=2",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+    DECK=d; ORDER=(d.order||[]).filter(function(id){ return d.cards[id]; });
+    render(); load(); paint();
+    if(location.hash){ var t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView(); }
+  }).catch(function(){ $("#cards").innerHTML='<p class="loading wrap">卡牌載入失敗，請重新整理網頁。</p>'; });
 })();
 </script>
 </body>
