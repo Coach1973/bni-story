@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>說完故事，就完成入會訪談｜大樹教練</title>
+<title>這是一場信任的遊戲：以下是遊戲說明書｜大樹教練</title>
 <meta name="description" content="入會訪談不是審查，而是深度了解即將加入團隊的會員夥伴狀態。讀完一張張故事卡，就完成 BNI 入會訪談表。">
 <meta property="og:title" content="說完故事，就完成入會訪談">
 <meta property="og:description" content="入會訪談不是審查，而是深度了解即將加入團隊的會員夥伴狀態。">
@@ -269,7 +269,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
 <body>
 <header class="topbar" id="top">
   <div class="wrap">
-    <a class="brand" href="#top">說完故事<b>・</b><span class="long">完成入會訪談</span></a>
+    <a class="brand" href="#top" id="brandTop">這是一場信任的遊戲<span class="long"><b>：</b>以下是遊戲說明書</span></a>
     <div class="prog" aria-label="填寫進度"><div class="bar"><i id="progBar"></i></div><span class="pct" id="progPct">0%</span></div>
     <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drop">卡牌 ☰</button>
     <nav class="drop" id="drop" aria-label="卡牌目錄"></nav>
@@ -282,7 +282,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
     <div class="hero-grid">
       <div>
         <div class="eyebrow">BNI 入會訪談・大樹教練</div>
-        <h1>說完故事，<em>就完成入會訪談</em></h1>
+        <h1>這是一場信任的遊戲：<em>以下是遊戲說明書</em></h1>
         <p class="lede">每一張卡牌，都是 BNI 這場信任遊戲的一條規則。讀完故事、選一選、寫下你的答案，入會訪談表就自動寫好了。</p>
         <ul class="chips">
           <li><b>76</b> 個國家</li>
@@ -411,6 +411,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
 
   /* ---------- menu ---------- */
   var menuBtn=$("#menuBtn"), drop=$("#drop");
+  document.getElementById("brandTop").addEventListener("click",function(e){ e.preventDefault(); drop.classList.remove("open"); window.scrollTo({top:0,behavior:"smooth"}); setTimeout(function(){ if(window.scrollY>2) window.scrollTo({top:0,behavior:"instant"}); },700); if(history.replaceState) history.replaceState(null,"",location.pathname+location.search); });
   menuBtn.addEventListener("click",function(){ var o=drop.classList.toggle("open"); menuBtn.setAttribute("aria-expanded",o); });
   drop.addEventListener("click",function(e){ if(e.target.closest("a")){ drop.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }});
   document.addEventListener("keydown",function(e){ if(e.key==="Escape"){ drop.classList.remove("open"); menuBtn.setAttribute("aria-expanded","false"); }});
@@ -609,7 +610,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
       {grp:"分會的會費及場地費"},
       {n:"費1",q:"費用 39,800 元（入會註冊 13,000＋年費 26,800），接受匯款與刷卡",a:v("f1_fee"),go:"f1_fee"},
       {n:"費2",q:"一旦加入 BNI，將不退還任何費用",a:v("f2_refund"),go:"f2_refund"},
-      {n:"費3",q:"場地費用由全體會員分攤，每月第一週例會繳交",a:v("f3_venue"),go:"f3_venue"}
+      {n:"費3",q:"實體分會：場地費用由全體會員分攤，每月第一週例會繳交（線上分會沒有場地費分攤）",a:v("f3_venue"),go:"f3_venue"}
     ];
   }
   function today(){ var d=new Date(); return d.getFullYear()+"/"+(d.getMonth()+1)+"/"+d.getDate(); }
