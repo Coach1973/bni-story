@@ -30,7 +30,8 @@
     "ref": "無",
     "prompt": "Epic landscape of a deep canyon at sunrise: on the left cliff a lone entrepreneur holds a glowing innovative product, on the far right cliff a bright modern city skyline of retail stores and corporate towers; a magnificent bridge made of many interlocking hands and people of different professions is forming across the gap. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
     "caption": "懸崖這頭是好產品，對岸是大客戶，中間由各行各業的夥伴搭起橋樑。",
-    "alt": "一座金色的橋跨越峽谷，從左邊的 A 點懸崖通往右邊的 B 點城市"
+    "alt": "一座金色的橋跨越峽谷，從左邊的 A 點懸崖通往右邊的 B 點城市",
+    "status": "已停用（2026-11-11 由 images/a-to-b.webp 導航圖取代）"
   },
   {
     "id": "IMG-004",
@@ -75,5 +76,137 @@
     "prompt": "Luxurious certificate background: deep charcoal textured paper with an ornate thin gold laurel wreath border, a subtle embossed star medallion at the center top, gentle gold foil sparkle, generous empty space in the middle for overlaid typography, flat frontal view. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
     "caption": "證書背景：深色紙紋＋金色桂冠框，中間留白給網頁疊字。",
     "alt": "深色底上的金色桂冠與星形徽章證書框"
+  },
+  {
+    "id": "license",
+    "file": "images/license.webp",
+    "section": "01 上路前，先拿駕照",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A confident Taiwanese businesswoman in her 40s in a tailored dark suit, sitting in the driver's seat of a premium car at an early-morning city intersection, calmly holding a freshly issued driver's license card toward the windshield while the traffic light glows green ahead and a long row of other cars waits in orderly lanes behind her. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "看得懂紅綠燈，大家的車才開得順。",
+    "alt": "清晨路口，一位女老闆坐在駕駛座拿著剛拿到的駕照，前方亮著綠燈",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "a-to-b",
+    "file": "images/a-to-b.webp",
+    "section": "03 從 A 點到 B 點（取代舊的懸崖橋圖）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Close-up over the shoulder of a Taiwanese businessman in his 40s holding a smartphone on a car dashboard at dawn, the screen showing a glowing navigation map with a long golden route line curving from a small start pin to a distant destination pin, a second faint much longer dotted route fading off the edge of the map, blurred highway with soft headlights beyond the windshield. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image, including on the phone screen.",
+    "caption": "導航第一件事：先知道你現在在哪裡。",
+    "alt": "清晨車內，手機導航畫面上一條金色路線從起點連到遠方的目的地",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "why-bni",
+    "file": "images/why-bni.webp",
+    "section": "04 為什麼是 BNI（誰在你的房間裡）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A warm wood-paneled private meeting room seen from the open doorway, a Taiwanese entrepreneur in his 30s standing at the threshold looking in, inside a round table of six well-dressed business owners of different trades (a doctor, a designer, a contractor, a lawyer, a chef, a photographer) turning to welcome him with open hands, one empty chair pulled out for him. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "你的房間裡坐著誰，決定你一年後在哪裡。",
+    "alt": "一位年輕老闆站在會議室門口，桌邊各行各業的老闆轉身歡迎他，留了一張空椅",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "golf-530",
+    "file": "images/golf-530.webp",
+    "section": "06 清晨 5 點半的高爾夫",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Two Taiwanese businessmen in their 50s in golf attire shaking hands on a misty golf course at first light, the sun just rising over the horizon, dew on the grass, golf bags beside them, a sense of trust and opportunity, wide composition with soft fog. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "有商機、有人脈的約，早一點也值得。",
+    "alt": "日出時分霧氣中的高爾夫球場，兩位老闆握手",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "substitute",
+    "file": "images/substitute.webp",
+    "section": "07 店長不在，有副店長（代理人）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A small elegant boutique shop at opening time, the owner (a Taiwanese woman in her 40s holding a travel suitcase) handing a set of keys and an apron to a smiling younger colleague standing behind the counter, warm interior lights switching on, the shop clearly staying open. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "店長出差，店照常營業——代理人是補位，不是替身。",
+    "alt": "提著行李箱的女老闆把鑰匙交給櫃檯後的年輕同事，店裡燈光亮著",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "gift",
+    "file": "images/gift.webp",
+    "section": "09 送禮要看收禮的人（合格引薦）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Elegant still life on a dark wooden table: two beautifully wrapped gift boxes, one opened revealing a premium vegetarian gift basket of fresh fruit and tea, beside it a handwritten-style blank card with no writing, a pair of hands in a dark suit sleeve gently presenting the vegetarian gift to another pair of hands, thoughtful and respectful mood. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "好禮物，是先懂收禮的人要什麼。",
+    "alt": "一雙手把精緻的水果茶禮盒遞給另一雙手",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "pro-team",
+    "file": "images/pro-team.webp",
+    "section": "10 職業球隊五件事（五項承諾）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Dynamic moment on an indoor basketball court: five Taiwanese players in matching dark gold-trimmed jerseys executing a perfect team pass play, one player leaping to receive an assist near the basket while teammates move in coordinated positions, arena lights glowing, motion blur on the ball. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image, no numbers on jerseys.",
+    "caption": "隊友最了解的人，最常拿到傳球。",
+    "alt": "籃球場上五位隊友默契傳球，一人跳起接到助攻",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "training",
+    "file": "images/training.webp",
+    "section": "11 沒有駕照，就是無照駕駛（培訓）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A Taiwanese businessman in his 50s at a home desk at early morning, wearing headphones and taking notes in a notebook while attending an online training class on a laptop (screen shows only a soft blurred video grid of faces), a cup of coffee steaming beside him, a modern smartphone lying unused next to an old-fashioned telephone to suggest untapped features. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image, including on screens.",
+    "caption": "功能一直都在，會用的人才拿得到。",
+    "alt": "清晨一位老闆戴耳機上線上課程、做筆記",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "focus-mlm",
+    "file": "images/focus-mlm.webp",
+    "section": "12 專心本業（多層次行銷政策）",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "A master craftsman (Taiwanese man in his 40s) in a leather apron intensely focused at his own workbench, finishing a beautiful handmade wooden chair under a single warm lamp, while in the softly blurred background several distracting glowing paths and doors lead away in different directions that he ignores. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "專心本業的人，最好推薦。",
+    "alt": "工匠在燈下專注完成手工木椅，背景幾條分岔的路被他忽略",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "chapter-company",
+    "file": "images/chapter-company.webp",
+    "section": "13 一個分會就是一家公司",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Early-morning business breakfast meeting in an elegant hotel function room: about twenty Taiwanese business owners in smart attire seated at long tables, one woman in her 40s standing at the front leading the meeting with a warm confident gesture, a smiling couple (husband member and his supportive wife visiting) in the foreground, sunrise light through tall windows. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "擔任職務，是學會領導一群老闆的機會。",
+    "alt": "清晨飯店會議廳，一位女主席站在前方帶領二十位老闆開會，前景一對夫妻微笑",
+    "generated": "2026-11-11 LK888"
+  },
+  {
+    "id": "ethics",
+    "file": "images/ethics.webp",
+    "section": "選配 六條道德規範",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "無",
+    "prompt": "Two Taiwanese business owners in their 50s sharing tea and a sincere handshake across a traditional wooden tea table in a calm tea house, a balance scale and a classic abacus resting on the side table symbolizing fair dealing, soft steam rising from the teapot, trustworthy and honest mood. Cinematic editorial photography style, warm amber and gold rim light against deep charcoal shadows, refined premium business mood, shallow depth of field, rich film grain. Absolutely no text, letters, numbers, logos, watermarks or signage anywhere in the image.",
+    "caption": "生意不成人情在。",
+    "alt": "茶館裡兩位老闆隔著茶桌真誠握手，一旁擺著天秤與算盤",
+    "generated": "2026-11-11 LK888"
   }
 ]
