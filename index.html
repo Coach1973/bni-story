@@ -213,6 +213,12 @@ input:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 
 .success.show{display:block}
 .success h3{font-family:var(--serif);font-weight:900;font-size:32px;margin:0 0 8px;color:var(--ok)}
 .success ol{margin:10px 0 0;padding-left:1.4em}
+.topreset{height:48px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:700 20px var(--sans);cursor:pointer;flex:none;padding:0 14px;white-space:nowrap}
+.rules{list-style:none;margin:18px 0;padding:0;display:grid;gap:12px;counter-reset:r}
+.rules li{counter-increment:r;position:relative;padding:14px 16px 14px 56px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.rules li::before{content:counter(r);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--gold-2);color:var(--gold-ink);font:800 20px/30px var(--sans);text-align:center}
+.rules .rt{display:block;font-size:22px;line-height:1.6}
+.rules .rn{display:block;margin-top:6px;font-size:20px;line-height:1.6;color:var(--muted)}
 .reset{background:none;border:0;color:var(--muted);font:500 20px var(--sans);text-decoration:underline;cursor:pointer;padding:8px}
 .loading{padding:60px 0;color:var(--muted);text-align:center}
 
@@ -271,6 +277,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
   <div class="wrap">
     <a class="brand" href="#top" id="brandTop">這是一場信任的遊戲<span class="long"><b>：</b>以下是遊戲說明書</span></a>
     <div class="prog" aria-label="填寫進度"><div class="bar"><i id="progBar"></i></div><span class="pct" id="progPct">0%</span></div>
+    <button type="button" class="topreset" id="topResetBtn">清除資料重來</button>
     <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drop">卡牌 ☰</button>
     <nav class="drop" id="drop" aria-label="卡牌目錄"></nav>
   </div>
@@ -363,7 +370,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
         </ol>
       </div>
     </div>
-    <p><button type="button" class="reset" id="resetBtn">清除我填的資料，重新開始</button></p>
+    <p><button type="button" class="reset" id="resetBtn">清除資料重來</button></p>
   </div>
 </section>
 </form>
@@ -392,7 +399,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var DECK = null, ORDER = [];
 
-  /* 一年目標 7 種（卡 2：從 A 點到 B 點） */
+  /* 一年目標 8 種（卡 2：從 A 點到 B 點） */
   var GOALS = [
     {id:"revenue", label:"增加營業額", target:"一年想多增加多少營業額？", now:"沒有 BNI 的情況下，現在一年營業額大約多少？", unit:"萬元", presets:[100,300,1000], mode:"add"},
     {id:"customers", label:"增加顧客數", target:"想多增加幾位顧客？", now:"現在大約有幾位顧客？", unit:"位", presets:[20,50,100], mode:"add"},
@@ -400,7 +407,8 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
     {id:"team", label:"壯大團隊", target:"希望團隊變成幾個人？", now:"現在團隊有幾個人？", unit:"人", presets:[8,20], mode:"to"},
     {id:"partners", label:"找合作廠商", target:"想多找幾家合作廠商？", now:"現在合作的廠商有幾家？", unit:"家", presets:[5,10], mode:"add"},
     {id:"highticket", label:"組高客單團隊", target:"目標是什麼樣子？", now:"現在是什麼樣子？", unit:"", tph:"例如：平均客單價 20 萬，每月接 1～2 案", nph:"例如：平均客單價 5 萬，每月 3 案", mode:"text"},
-    {id:"brand", label:"知名度／市占率／獲利度", target:"想提升到什麼程度？", now:"現在大概在哪裡？", unit:"", tph:"例如：成為台南前三大品牌攝影", nph:"例如：大多是熟客介紹，網路上幾乎搜不到", mode:"text"}
+    {id:"brand", label:"知名度／市占率／獲利度", target:"想提升到什麼程度？", now:"現在大概在哪裡？", unit:"", tph:"例如：成為台南前三大品牌攝影", nph:"例如：大多是熟客介紹，網路上幾乎搜不到", mode:"text"},
+    {id:"netprofit", label:"增加淨收益", target:"一年想多增加多少淨收益？", now:"沒有 BNI 的情況下，現在一年淨收益大約多少？", unit:"萬元", presets:[30,100,300], mode:"add"}
   ];
   var SOURCES = [["q5_net","網路"],["q5_ref","轉介紹"],["q5_cold","陌生開發"],["q5_other","其他"]];
 
@@ -472,6 +480,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
       }
       html+='<div class="story">'+c.story.map(function(p){ return "<p>"+esc(p)+"</p>"; }).join("")+'</div>';
       if(c.special==="marbles") html+='<div class="cards-row" aria-label="三張黃牌、一張紅牌"><i></i><i></i><i></i><i class="red"></i><span>6 個月：3 張黃牌額度，第 4 次紅牌退場</span></div>';
+      if(c.rules&&c.rules.length) html+='<ol class="rules">'+c.rules.map(function(r){ return '<li><span class="rt">「'+esc(r.text)+'」</span><span class="rn">註解｜'+esc(r.note)+'</span></li>'; }).join("")+'</ol>';
       if(c.quotes&&c.quotes.length) html+='<ul class="quotes">'+c.quotes.map(function(q){ return "<li>"+esc(q)+"</li>"; }).join("")+'</ul>';
       if(c.choices){
         html+='<p class="ask">'+esc(c.choices.ask)+'</p><div class="choices" role="group">'+
@@ -665,11 +674,13 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
     $("#submitBtn").disabled=true; $("#submitBtn").textContent="已送出";
     burst(100);
   });
-  $("#resetBtn").addEventListener("click",function(){
+  function doReset(){
     if(!confirm("確定要清除這台裝置上填寫的資料，從頭開始嗎？")) return;
     try{ localStorage.removeItem(KEY); }catch(e){}
     location.hash=""; location.reload();
-  });
+  }
+  $("#resetBtn").addEventListener("click",doReset);
+  $("#topResetBtn").addEventListener("click",doReset);
 
   /* ---------- 只記住填的字（A/B 選擇不記，重開網頁可以重新展示） ---------- */
   function save(){
@@ -714,7 +725,7 @@ canvas#fx{position:fixed;inset:0;pointer-events:none;z-index:80}
   }
 
   /* ---------- 啟動：讀 cards.json（順序＝order） ---------- */
-  fetch("cards.json?v=2",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+  fetch("cards.json?v=3",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
     DECK=d; ORDER=(d.order||[]).filter(function(id){ return d.cards[id]; });
     render(); load(); paint();
     if(location.hash){ var t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView(); }
